@@ -9,7 +9,7 @@ An original logic and cipher puzzle game based on the Simulation Zero fictional 
 
 ## Play / 开始游戏
 
-- Online game via GitHub Pages (deployment status is shown in the repository's Pages settings).
+- **[Play online / 在线开始游戏](https://kjloo2311-a11y.github.io/Simulation-Zero-Codebreaker/)** — GitHub Pages deployment verified; open in your browser.
 - Offline: [download index.html](https://raw.githubusercontent.com/kjloo2311-a11y/Simulation-Zero-Codebreaker/main/index.html) and open it in a web browser. No installation is required.
 
 ## How to play / 玩法
