@@ -1,0 +1,7 @@
+# V4.0 Alpha · Signature Restoration
+
+* Used the matching original HTML as src/Signature-V3.html. Its embedded style block is retained with scoped additions and an updated version comment. V3 contains 16,152 CSS bytes, 11 media rules, 3 keyframes and 94 function declarations. The simplified Alpha has 790 CSS bytes, no media rules or keyframes, 35 function declarations and no localStorage calls. The full input and ZIP entry inventory is in evidence/input.json.
+* Preserved the original startup, language guide, play screens, keypad, ECHO orb, navigation, difficulty slots, daily games, sound toggle, results, sharing, achievements, transmission collection, export and restore.
+* Added a platinum diamond and reduced-motion support, AI configuration and personality controls inside AI Lab, compact speaker labels and scrollable exchanges inside the existing assistant panel. Added VERITAS discoveries and classified titles to Archive.
+* Reused the source personality, evidence, probability, authorization and budget rules. Adapted the coordinator, public history and dialogue selection for the original game callbacks. The board alone scores guesses. Public history is replayed at each turn. Duplicate hint requests return the existing hint without a second charge. New restrictions apply to automatic detail on harder levels.
+* Added separate V4 storage and V3 migration. Updated the original feature tests for edition labels, isolated storage, an ECHO-only fixture and duplicate hint accounting.

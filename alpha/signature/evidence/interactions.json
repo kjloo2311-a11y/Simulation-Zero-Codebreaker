@@ -1,0 +1,35 @@
+{
+  "checks": [
+    [
+      "ECHO Only",
+      "Silent",
+      0,
+      "both protocols"
+    ],
+    [
+      "VERITAS Only",
+      "On Demand",
+      1,
+      "both protocols"
+    ],
+    [
+      "Random AI",
+      "Minimal",
+      2,
+      "both protocols"
+    ],
+    [
+      "Dual AI",
+      "Balanced",
+      3,
+      "both protocols"
+    ],
+    [
+      "Adaptive AI",
+      "Detailed",
+      4,
+      "both protocols"
+    ]
+  ],
+  "errors": []
+}

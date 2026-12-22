@@ -1,0 +1,5042 @@
+[
+  {
+    "id": "D001",
+    "speaker": "ECHO",
+    "event": "init",
+    "sourceCategory": "welcome",
+    "text": {
+      "en": "Protocol initialised.",
+      "zh": "协议已初始化。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D002",
+    "speaker": "ECHO",
+    "event": "init",
+    "sourceCategory": "welcome",
+    "text": {
+      "en": "ECHO online. Awaiting your input.",
+      "zh": "ECHO 已上线，等待你的输入。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D003",
+    "speaker": "ECHO",
+    "event": "init",
+    "sourceCategory": "welcome",
+    "text": {
+      "en": "Every guess leaves an echo.",
+      "zh": "每一次推演，都会留下回声。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "D004",
+    "speaker": "ECHO",
+    "event": "init",
+    "sourceCategory": "welcome",
+    "text": {
+      "en": "A new sequence awaits verification.",
+      "zh": "一个新的序列等待验证。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D005",
+    "speaker": "ECHO",
+    "event": "init",
+    "sourceCategory": "welcome",
+    "text": {
+      "en": "The answer exists. Your task is to identify it.",
+      "zh": "答案已经存在，你的任务是找出它。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D006",
+    "speaker": "ECHO",
+    "event": "init",
+    "sourceCategory": "welcome",
+    "text": {
+      "en": "Let the evidence guide your next decision.",
+      "zh": "让证据引导你的下一次判断。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "D007",
+    "speaker": "ECHO",
+    "event": "init",
+    "sourceCategory": "welcome",
+    "text": {
+      "en": "The terminal is ready for analysis.",
+      "zh": "终端已准备就绪，可以开始分析。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D008",
+    "speaker": "ECHO",
+    "event": "init",
+    "sourceCategory": "welcome",
+    "text": {
+      "en": "A new deduction session has begun.",
+      "zh": "新的推演会话已经开始。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D009",
+    "speaker": "ECHO",
+    "event": "init",
+    "sourceCategory": "welcome",
+    "text": {
+      "en": "The sequence is concealed. The rules are available.",
+      "zh": "序列尚未公开，规则已可查阅。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D010",
+    "speaker": "ECHO",
+    "event": "init",
+    "sourceCategory": "welcome",
+    "text": {
+      "en": "Welcome, Operator. The protocol is ready.",
+      "zh": "欢迎，操作员。协议已准备就绪。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D011",
+    "speaker": "ECHO",
+    "event": "tutorial",
+    "sourceCategory": "tutorial",
+    "text": {
+      "en": "A represents a correct digit in the correct position.",
+      "zh": "A 代表数字及位置均正确。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D012",
+    "speaker": "ECHO",
+    "event": "tutorial",
+    "sourceCategory": "tutorial",
+    "text": {
+      "en": "B represents a correct digit in an incorrect position.",
+      "zh": "B 代表数字正确，但位置错误。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D013",
+    "speaker": "ECHO",
+    "event": "tutorial",
+    "sourceCategory": "tutorial",
+    "text": {
+      "en": "Zero is a valid starting digit.",
+      "zh": "0 可以作为密码的首位数字。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D014",
+    "speaker": "ECHO",
+    "event": "tutorial",
+    "sourceCategory": "tutorial",
+    "text": {
+      "en": "Each valid result provides a constraint.",
+      "zh": "每一项有效反馈都会提供一个约束条件。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D015",
+    "speaker": "ECHO",
+    "event": "tutorial",
+    "sourceCategory": "tutorial",
+    "text": {
+      "en": "A valid guess is not necessarily an efficient guess.",
+      "zh": "合法的猜测不一定是高效的猜测。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D016",
+    "speaker": "ECHO",
+    "event": "tutorial",
+    "sourceCategory": "tutorial",
+    "text": {
+      "en": "Enter a sequence that matches the required length.",
+      "zh": "请输入符合指定长度的序列。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D017",
+    "speaker": "ECHO",
+    "event": "tutorial",
+    "sourceCategory": "tutorial",
+    "text": {
+      "en": "The current protocol does not permit repeated digits.",
+      "zh": "当前协议不允许重复数字。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D018",
+    "speaker": "ECHO",
+    "event": "tutorial",
+    "sourceCategory": "tutorial",
+    "text": {
+      "en": "The order of the digits matters.",
+      "zh": "数字的排列顺序同样重要。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D019",
+    "speaker": "ECHO",
+    "event": "tutorial",
+    "sourceCategory": "tutorial",
+    "text": {
+      "en": "A result of zero A and zero B excludes every submitted digit.",
+      "zh": "0A0B 表示所有提交的数字均可排除。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D020",
+    "speaker": "ECHO",
+    "event": "tutorial",
+    "sourceCategory": "tutorial",
+    "text": {
+      "en": "A correct digit may occupy an incorrect position.",
+      "zh": "正确的数字可能位于错误的位置。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D021",
+    "speaker": "ECHO",
+    "event": "debate",
+    "sourceCategory": "tutorial",
+    "text": {
+      "en": "Compare multiple results before establishing a conclusion.",
+      "zh": "在建立结论之前，请比较多项反馈。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "D022",
+    "speaker": "ECHO",
+    "event": "tutorial",
+    "sourceCategory": "tutorial",
+    "text": {
+      "en": "You may request assistance when necessary.",
+      "zh": "必要时，你可以请求辅助。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D023",
+    "speaker": "ECHO",
+    "event": "tutorial",
+    "sourceCategory": "tutorial",
+    "text": {
+      "en": "Invalid submissions do not consume attempts.",
+      "zh": "无效提交不会消耗尝试次数。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D024",
+    "speaker": "ECHO",
+    "event": "tutorial",
+    "sourceCategory": "tutorial",
+    "text": {
+      "en": "The history panel contains your previous results.",
+      "zh": "历史面板包含你之前的推演结果。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D025",
+    "speaker": "ECHO",
+    "event": "debate",
+    "sourceCategory": "tutorial",
+    "text": {
+      "en": "You may proceed at your own pace.",
+      "zh": "你可以按照自己的节奏进行推演。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "D026",
+    "speaker": "ECHO",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "New information detected.",
+      "zh": "检测到新的信息。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D027",
+    "speaker": "ECHO",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "The feedback has changed.",
+      "zh": "反馈结果发生了变化。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D028",
+    "speaker": "ECHO",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "Your previous guess remains relevant.",
+      "zh": "你之前的猜测仍具有参考价值。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D029",
+    "speaker": "ECHO",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "This sequence has already been tested.",
+      "zh": "该序列已经验证过。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D030",
+    "speaker": "ECHO",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "Compare this result with the previous one.",
+      "zh": "将本次结果与上一次进行比较。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D031",
+    "speaker": "ECHO",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "The candidate pool has decreased.",
+      "zh": "候选密码范围已经缩小。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D032",
+    "speaker": "ECHO",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "This attempt provides no additional information.",
+      "zh": "本次尝试没有提供额外信息。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D033",
+    "speaker": "ECHO",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "Several possibilities remain consistent with the evidence.",
+      "zh": "仍有多个可能答案符合现有证据。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D034",
+    "speaker": "ECHO",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "The arrangement has changed, but the selected digits remain identical.",
+      "zh": "排列顺序发生了变化，但所选数字保持一致。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D035",
+    "speaker": "ECHO",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "One digit differs from your previous submission.",
+      "zh": "与上一次提交相比，有一个数字发生了变化。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D036",
+    "speaker": "ECHO",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "Multiple positions have been modified.",
+      "zh": "多个位置已经改变。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D037",
+    "speaker": "ECHO",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "The latest result contains more positional matches.",
+      "zh": "最新结果中，位置正确的数字数量有所增加。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D038",
+    "speaker": "ECHO",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "The number of positional matches has decreased.",
+      "zh": "位置正确的数字数量有所减少。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D039",
+    "speaker": "ECHO",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "The total number of matching digits remains unchanged.",
+      "zh": "匹配数字的总数保持不变。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D040",
+    "speaker": "ECHO",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "A previously untested digit has been introduced.",
+      "zh": "本次输入包含一个尚未测试的数字。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D041",
+    "speaker": "ECHO",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "Your current sequence differs from all earlier submissions.",
+      "zh": "当前序列与此前所有提交均不相同。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D042",
+    "speaker": "ECHO",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "The latest feedback matches an earlier result.",
+      "zh": "最新反馈与此前的一项结果相同。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D043",
+    "speaker": "ECHO",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "Your recent guesses share several common digits.",
+      "zh": "最近几次猜测包含多个共同数字。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D044",
+    "speaker": "ECHO",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "The latest observation has been recorded.",
+      "zh": "最新观察结果已经记录。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D045",
+    "speaker": "ECHO",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "The available evidence has changed since the previous analysis.",
+      "zh": "与上一次分析相比，现有证据已经发生变化。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D046",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "The evidence supports multiple interpretations.",
+      "zh": "现有证据支持多种解释。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D047",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "We have eliminated {eliminated} possible sequences.",
+      "zh": "已排除 {eliminated} 种可能序列。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D048",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "Only {remaining} candidates remain.",
+      "zh": "目前仅剩 {remaining} 种候选密码。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D049",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "A different arrangement may provide more information.",
+      "zh": "改变数字排列或许能够获得更多信息。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D050",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "Your latest guess reduced the candidate pool by {reduction}%.",
+      "zh": "最新猜测使候选范围缩小了 {reduction}%。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D051",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "Consider testing digits that have not yet appeared.",
+      "zh": "可以考虑测试尚未出现的数字。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D052",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "Changing several variables at once may complicate interpretation.",
+      "zh": "同时改变多个变量可能增加分析难度。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D053",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "A controlled comparison could improve the analysis.",
+      "zh": "控制变量进行比较可能有助于分析。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D054",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "The previous feedback provides a useful constraint.",
+      "zh": "上一次反馈提供了有用的约束条件。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D055",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "The remaining candidates contain several recurring patterns.",
+      "zh": "剩余候选密码包含若干重复出现的规律。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D056",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "Some positions remain less constrained than others.",
+      "zh": "部分位置受到的约束相对较少。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D057",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "The candidate distribution is not uniform across positions.",
+      "zh": "候选数字在各个位置上的分布并不均匀。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D058",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "Your next guess could distinguish between competing candidates.",
+      "zh": "下一次猜测可以尝试区分不同的候选答案。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D059",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "A repeated result does not necessarily imply an identical arrangement.",
+      "zh": "相同的反馈不一定代表相同的排列。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D060",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "Positional information should be evaluated separately from digit membership.",
+      "zh": "应分别分析数字是否存在及其所在位置。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D061",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "The current evidence limits the possible arrangements.",
+      "zh": "当前证据限制了可能的排列方式。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D062",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "Several candidate sequences share the same digit composition.",
+      "zh": "多个候选序列具有相同的数字组成。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D063",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "The latest result provides stronger constraints than the previous result.",
+      "zh": "最新结果比此前结果提供了更强的约束。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D064",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "A systematic comparison may reveal additional information.",
+      "zh": "系统性的比较可能揭示额外信息。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D065",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "The candidate set remains larger than one.",
+      "zh": "当前仍存在多个候选答案。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D066",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "Testing an alternative position may resolve this ambiguity.",
+      "zh": "测试其他位置可能有助于消除歧义。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D067",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "Your previous deductions remain compatible with the current evidence.",
+      "zh": "你此前的推演结论仍与当前证据相容。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D068",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "The information gained from this attempt is limited.",
+      "zh": "本次尝试获得的信息较为有限。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D069",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "Consider a guess that separates the remaining possibilities.",
+      "zh": "可以考虑选择能够区分剩余候选答案的猜测。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D070",
+    "speaker": "ECHO",
+    "event": "analysis",
+    "sourceCategory": "analysis",
+    "text": {
+      "en": "The analysis is ready for your next input.",
+      "zh": "分析已准备就绪，等待下一次输入。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D071",
+    "speaker": "ECHO",
+    "event": "deduction",
+    "sourceCategory": "deduction",
+    "text": {
+      "en": "Digit {digit} has been eliminated.",
+      "zh": "数字 {digit} 已被排除。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D072",
+    "speaker": "ECHO",
+    "event": "deduction",
+    "sourceCategory": "deduction",
+    "text": {
+      "en": "Position {position} has been confirmed.",
+      "zh": "第 {position} 位已经确认。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D073",
+    "speaker": "ECHO",
+    "event": "deduction",
+    "sourceCategory": "deduction",
+    "text": {
+      "en": "All remaining candidates share this characteristic.",
+      "zh": "所有剩余候选密码均具有这一特征。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D074",
+    "speaker": "ECHO",
+    "event": "deduction",
+    "sourceCategory": "deduction",
+    "text": {
+      "en": "The conclusion is consistent with every recorded result.",
+      "zh": "该结论与全部历史反馈一致。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D075",
+    "speaker": "ECHO",
+    "event": "deduction",
+    "sourceCategory": "deduction",
+    "text": {
+      "en": "A unique candidate remains.",
+      "zh": "目前只剩一个候选答案。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D076",
+    "speaker": "ECHO",
+    "event": "deduction",
+    "sourceCategory": "deduction",
+    "text": {
+      "en": "Digit {digit} appears in every remaining candidate.",
+      "zh": "数字 {digit} 出现在所有剩余候选密码中。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D077",
+    "speaker": "ECHO",
+    "event": "deduction",
+    "sourceCategory": "deduction",
+    "text": {
+      "en": "Digit {digit} cannot occupy position {position}.",
+      "zh": "数字 {digit} 不可能位于第 {position} 位。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D078",
+    "speaker": "ECHO",
+    "event": "deduction",
+    "sourceCategory": "deduction",
+    "text": {
+      "en": "The available evidence excludes this arrangement.",
+      "zh": "现有证据已经排除了这一排列方式。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D079",
+    "speaker": "ECHO",
+    "event": "deduction",
+    "sourceCategory": "deduction",
+    "text": {
+      "en": "Every remaining sequence satisfies the recorded constraints.",
+      "zh": "所有剩余序列均符合已记录的约束条件。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D080",
+    "speaker": "ECHO",
+    "event": "deduction",
+    "sourceCategory": "deduction",
+    "text": {
+      "en": "This positional relationship has been verified.",
+      "zh": "这一位置关系已经得到验证。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D081",
+    "speaker": "ECHO",
+    "event": "deduction",
+    "sourceCategory": "deduction",
+    "text": {
+      "en": "The latest feedback eliminates the previous alternative.",
+      "zh": "最新反馈已经排除了此前的另一种可能。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D082",
+    "speaker": "ECHO",
+    "event": "deduction",
+    "sourceCategory": "deduction",
+    "text": {
+      "en": "The identified digit must occupy one of the remaining valid positions.",
+      "zh": "已识别的数字必定位于剩余的有效位置之一。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D083",
+    "speaker": "ECHO",
+    "event": "deduction",
+    "sourceCategory": "deduction",
+    "text": {
+      "en": "The candidate set confirms this deduction.",
+      "zh": "候选集合验证了这一推演结论。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D084",
+    "speaker": "ECHO",
+    "event": "deduction",
+    "sourceCategory": "deduction",
+    "text": {
+      "en": "No remaining candidate contains the excluded digit.",
+      "zh": "所有剩余候选密码均不包含已排除的数字。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D085",
+    "speaker": "ECHO",
+    "event": "deduction",
+    "sourceCategory": "deduction",
+    "text": {
+      "en": "The previous ambiguity has been resolved.",
+      "zh": "此前存在的歧义已经消除。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D086",
+    "speaker": "ECHO",
+    "event": "deduction",
+    "sourceCategory": "deduction",
+    "text": {
+      "en": "This conclusion follows directly from the recorded feedback.",
+      "zh": "该结论可以直接由已记录的反馈推导得出。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D087",
+    "speaker": "ECHO",
+    "event": "deduction",
+    "sourceCategory": "deduction",
+    "text": {
+      "en": "The remaining candidates agree on this position.",
+      "zh": "所有剩余候选密码在这一位置上保持一致。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D088",
+    "speaker": "ECHO",
+    "event": "deduction",
+    "sourceCategory": "deduction",
+    "text": {
+      "en": "The proposed arrangement contradicts a verified result.",
+      "zh": "提议的排列与一项已验证结果存在矛盾。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D089",
+    "speaker": "ECHO",
+    "event": "deduction",
+    "sourceCategory": "deduction",
+    "text": {
+      "en": "The confirmed information remains valid after the latest attempt.",
+      "zh": "最新尝试并未否定此前已经确认的信息。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D090",
+    "speaker": "ECHO",
+    "event": "deduction",
+    "sourceCategory": "deduction",
+    "text": {
+      "en": "The evidence now supports a single sequence.",
+      "zh": "现有证据现在仅支持一个序列。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D091",
+    "speaker": "ECHO",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "I have a hypothesis, not a conclusion.",
+      "zh": "我有一个假设，但还不是结论。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "D092",
+    "speaker": "ECHO",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "Digit {digit} may be relevant. Further verification is required.",
+      "zh": "数字 {digit} 可能与答案有关，仍需进一步验证。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D093",
+    "speaker": "ECHO",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "The pattern appears consistent, but the evidence is incomplete.",
+      "zh": "目前的规律看似一致，但证据并不完整。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D094",
+    "speaker": "ECHO",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "This interpretation remains unverified.",
+      "zh": "这一解释尚未得到验证。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "D095",
+    "speaker": "ECHO",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "Consider this possibility, but do not treat it as fact.",
+      "zh": "可以考虑这种可能性，但不要将其视为事实。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "D096",
+    "speaker": "ECHO",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "An alternative arrangement may explain the feedback.",
+      "zh": "另一种排列方式也可能解释当前反馈。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D097",
+    "speaker": "ECHO",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "This digit may occupy position {position}.",
+      "zh": "该数字可能位于第 {position} 位。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D098",
+    "speaker": "ECHO",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "The current pattern suggests a possible relationship.",
+      "zh": "当前规律显示出一种潜在的关联。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D099",
+    "speaker": "ECHO",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "One interpretation is more consistent with the current candidate distribution.",
+      "zh": "其中一种解释与当前候选分布更为一致。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D100",
+    "speaker": "ECHO",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "This assumption requires an additional test.",
+      "zh": "这一假设仍需要额外测试。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D101",
+    "speaker": "ECHO",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "The observed similarity may be coincidental.",
+      "zh": "观察到的相似性可能只是巧合。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D102",
+    "speaker": "ECHO",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "A different explanation remains possible.",
+      "zh": "仍然存在其他可能的解释。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D103",
+    "speaker": "ECHO",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "I propose testing this arrangement as a working hypothesis.",
+      "zh": "建议将这一排列作为待验证假设进行测试。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D104",
+    "speaker": "ECHO",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "The hypothesis is compatible with some, but not all, remaining candidates.",
+      "zh": "这一假设与部分剩余候选密码相容，但并非全部。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D105",
+    "speaker": "ECHO",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "This suggestion should remain provisional.",
+      "zh": "这项建议应暂时保留为初步判断。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "D106",
+    "speaker": "ECHO",
+    "event": "uncertainty",
+    "sourceCategory": "uncertainty",
+    "text": {
+      "en": "Insufficient evidence.",
+      "zh": "证据不足。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D107",
+    "speaker": "ECHO",
+    "event": "uncertainty",
+    "sourceCategory": "uncertainty",
+    "text": {
+      "en": "I cannot establish a unique conclusion.",
+      "zh": "目前无法确定唯一结论。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D108",
+    "speaker": "ECHO",
+    "event": "uncertainty",
+    "sourceCategory": "uncertainty",
+    "text": {
+      "en": "Several explanations remain possible.",
+      "zh": "仍存在多种可能的解释。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D109",
+    "speaker": "ECHO",
+    "event": "uncertainty",
+    "sourceCategory": "uncertainty",
+    "text": {
+      "en": "Additional verification is recommended.",
+      "zh": "建议进行进一步验证。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D110",
+    "speaker": "ECHO",
+    "event": "uncertainty",
+    "sourceCategory": "uncertainty",
+    "text": {
+      "en": "Uncertainty is not the same as error.",
+      "zh": "不确定并不等同于错误。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D111",
+    "speaker": "ECHO",
+    "event": "uncertainty",
+    "sourceCategory": "uncertainty",
+    "text": {
+      "en": "The available information does not resolve this question.",
+      "zh": "现有信息不足以解决这一问题。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D112",
+    "speaker": "ECHO",
+    "event": "uncertainty",
+    "sourceCategory": "uncertainty",
+    "text": {
+      "en": "No definitive positional conclusion can be established.",
+      "zh": "目前无法建立明确的位置结论。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D113",
+    "speaker": "ECHO",
+    "event": "uncertainty",
+    "sourceCategory": "uncertainty",
+    "text": {
+      "en": "The candidate distribution does not strongly favour one interpretation.",
+      "zh": "候选分布并未明显支持某一种解释。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D114",
+    "speaker": "ECHO",
+    "event": "uncertainty",
+    "sourceCategory": "uncertainty",
+    "text": {
+      "en": "A confident statement would exceed the available evidence.",
+      "zh": "作出确定性判断将超出现有证据的支持范围。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D115",
+    "speaker": "ECHO",
+    "event": "uncertainty",
+    "sourceCategory": "uncertainty",
+    "text": {
+      "en": "The analysis remains inconclusive.",
+      "zh": "当前分析尚无定论。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D116",
+    "speaker": "ECHO",
+    "event": "self_correction",
+    "sourceCategory": "self_correction",
+    "text": {
+      "en": "Correction required.",
+      "zh": "需要修正。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D117",
+    "speaker": "ECHO",
+    "event": "self_correction",
+    "sourceCategory": "self_correction",
+    "text": {
+      "en": "My previous hypothesis is no longer supported.",
+      "zh": "先前的假设已不再获得证据支持。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D118",
+    "speaker": "ECHO",
+    "event": "self_correction",
+    "sourceCategory": "self_correction",
+    "text": {
+      "en": "New evidence contradicts the earlier interpretation.",
+      "zh": "新证据与先前的解释存在矛盾。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D119",
+    "speaker": "ECHO",
+    "event": "self_correction",
+    "sourceCategory": "self_correction",
+    "text": {
+      "en": "The previous conclusion was premature.",
+      "zh": "先前的结论过于仓促。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D120",
+    "speaker": "ECHO",
+    "event": "self_correction",
+    "sourceCategory": "self_correction",
+    "text": {
+      "en": "Hypothesis {hypothesis_id} has been rejected.",
+      "zh": "假设 {hypothesis_id} 已被否定。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D121",
+    "speaker": "ECHO",
+    "event": "self_correction",
+    "sourceCategory": "self_correction",
+    "text": {
+      "en": "The evidence takes priority over my earlier assumption.",
+      "zh": "证据的优先级高于我先前的假设。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D122",
+    "speaker": "ECHO",
+    "event": "self_correction",
+    "sourceCategory": "self_correction",
+    "text": {
+      "en": "The analysis has been updated.",
+      "zh": "分析结果已更新。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D123",
+    "speaker": "ECHO",
+    "event": "self_correction",
+    "sourceCategory": "self_correction",
+    "text": {
+      "en": "A correction does not alter the original evidence.",
+      "zh": "修正判断不会改变原始证据。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D124",
+    "speaker": "ECHO",
+    "event": "self_correction",
+    "sourceCategory": "self_correction",
+    "text": {
+      "en": "The earlier interpretation must be reconsidered.",
+      "zh": "此前的解释需要重新评估。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D125",
+    "speaker": "ECHO",
+    "event": "self_correction",
+    "sourceCategory": "self_correction",
+    "text": {
+      "en": "My previous suggestion is incompatible with the latest result.",
+      "zh": "我之前的建议与最新结果不相容。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D126",
+    "speaker": "ECHO",
+    "event": "self_correction",
+    "sourceCategory": "self_correction",
+    "text": {
+      "en": "The assumption has been removed from the active analysis.",
+      "zh": "该假设已从当前分析中移除。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D127",
+    "speaker": "ECHO",
+    "event": "self_correction",
+    "sourceCategory": "self_correction",
+    "text": {
+      "en": "The new constraint invalidates the earlier hypothesis.",
+      "zh": "新的约束条件否定了此前的假设。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D128",
+    "speaker": "ECHO",
+    "event": "self_correction",
+    "sourceCategory": "self_correction",
+    "text": {
+      "en": "The revised interpretation is more consistent with the evidence.",
+      "zh": "修正后的解释与现有证据更加一致。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D129",
+    "speaker": "ECHO",
+    "event": "self_correction",
+    "sourceCategory": "self_correction",
+    "text": {
+      "en": "The earlier statement should not be used as a verified conclusion.",
+      "zh": "此前的陈述不应作为已验证结论使用。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D130",
+    "speaker": "ECHO",
+    "event": "self_correction",
+    "sourceCategory": "self_correction",
+    "text": {
+      "en": "Correction recorded. The deduction process may continue.",
+      "zh": "修正已记录，推演过程可以继续。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D131",
+    "speaker": "ECHO",
+    "event": "cipher_interaction",
+    "sourceCategory": "cipher_interaction",
+    "text": {
+      "en": "Encrypted transmission detected.",
+      "zh": "检测到加密通讯。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D132",
+    "speaker": "ECHO",
+    "event": "cipher_interaction",
+    "sourceCategory": "cipher_interaction",
+    "text": {
+      "en": "The message structure has been altered.",
+      "zh": "讯息结构已经发生变化。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D133",
+    "speaker": "ECHO",
+    "event": "cipher_interaction",
+    "sourceCategory": "cipher_interaction",
+    "text": {
+      "en": "The original information may still be recoverable.",
+      "zh": "原始信息可能仍然可以恢复。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D134",
+    "speaker": "ECHO",
+    "event": "cipher_interaction",
+    "sourceCategory": "cipher_interaction",
+    "text": {
+      "en": "Examine the relationship between characters.",
+      "zh": "检查字符之间的对应关系。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D135",
+    "speaker": "ECHO",
+    "event": "cipher_interaction",
+    "sourceCategory": "cipher_interaction",
+    "text": {
+      "en": "The sequence may have been reversed.",
+      "zh": "该序列可能经过反向排列。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D136",
+    "speaker": "ECHO",
+    "event": "cipher_interaction",
+    "sourceCategory": "cipher_interaction",
+    "text": {
+      "en": "Consider a consistent alphabetical shift.",
+      "zh": "尝试检查字母是否发生固定偏移。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D137",
+    "speaker": "ECHO",
+    "event": "cipher_interaction",
+    "sourceCategory": "cipher_interaction",
+    "text": {
+      "en": "The symbols may represent a different encoding system.",
+      "zh": "这些符号可能属于另一种编码系统。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D138",
+    "speaker": "ECHO",
+    "event": "cipher_interaction",
+    "sourceCategory": "cipher_interaction",
+    "text": {
+      "en": "Decryption successful.",
+      "zh": "解密成功。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D139",
+    "speaker": "ECHO",
+    "event": "cipher_interaction",
+    "sourceCategory": "cipher_interaction",
+    "text": {
+      "en": "The decoded message matches the expected result.",
+      "zh": "解密讯息与预期结果一致。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D140",
+    "speaker": "ECHO",
+    "event": "cipher_interaction",
+    "sourceCategory": "cipher_interaction",
+    "text": {
+      "en": "A readable message is not necessarily an accurate message.",
+      "zh": "可读的讯息不一定是准确的讯息。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D141",
+    "speaker": "ECHO",
+    "event": "cipher_interaction",
+    "sourceCategory": "cipher_interaction",
+    "text": {
+      "en": "Character frequency may provide a useful clue.",
+      "zh": "字符出现的频率可能提供有用线索。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D142",
+    "speaker": "ECHO",
+    "event": "cipher_interaction",
+    "sourceCategory": "cipher_interaction",
+    "text": {
+      "en": "The spacing between symbols may contain relevant information.",
+      "zh": "符号之间的间隔可能包含相关信息。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D143",
+    "speaker": "ECHO",
+    "event": "cipher_interaction",
+    "sourceCategory": "cipher_interaction",
+    "text": {
+      "en": "Verify the selected cipher before interpreting the output.",
+      "zh": "在解释输出结果之前，请确认所选密码算法。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D144",
+    "speaker": "ECHO",
+    "event": "cipher_interaction",
+    "sourceCategory": "cipher_interaction",
+    "text": {
+      "en": "The encryption key determines the transformation.",
+      "zh": "加密密钥决定了信息的转换方式。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D145",
+    "speaker": "ECHO",
+    "event": "cipher_interaction",
+    "sourceCategory": "cipher_interaction",
+    "text": {
+      "en": "A different key produces a different result.",
+      "zh": "不同的密钥会产生不同的结果。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D146",
+    "speaker": "ECHO",
+    "event": "cipher_interaction",
+    "sourceCategory": "cipher_interaction",
+    "text": {
+      "en": "The current input contains unsupported characters.",
+      "zh": "当前输入包含不受支持的字符。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D147",
+    "speaker": "ECHO",
+    "event": "cipher_interaction",
+    "sourceCategory": "cipher_interaction",
+    "text": {
+      "en": "The transformation has been completed.",
+      "zh": "信息转换已经完成。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D148",
+    "speaker": "ECHO",
+    "event": "cipher_interaction",
+    "sourceCategory": "cipher_interaction",
+    "text": {
+      "en": "Reversing the transformation may recover the original text.",
+      "zh": "逆向执行转换可能恢复原始文本。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D149",
+    "speaker": "ECHO",
+    "event": "cipher_interaction",
+    "sourceCategory": "cipher_interaction",
+    "text": {
+      "en": "Encoding and encryption are not equivalent processes.",
+      "zh": "编码与加密并非等同的过程。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D150",
+    "speaker": "ECHO",
+    "event": "cipher_interaction",
+    "sourceCategory": "cipher_interaction",
+    "text": {
+      "en": "The recovered message is ready for verification.",
+      "zh": "已恢复的讯息等待验证。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D151",
+    "speaker": "ECHO",
+    "event": "victory",
+    "sourceCategory": "victory",
+    "text": {
+      "en": "Sequence verified. Protocol complete.",
+      "zh": "序列已验证，协议完成。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D152",
+    "speaker": "ECHO",
+    "event": "victory",
+    "sourceCategory": "victory",
+    "text": {
+      "en": "Your conclusion matches the evidence.",
+      "zh": "你的结论与证据一致。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D153",
+    "speaker": "ECHO",
+    "event": "victory",
+    "sourceCategory": "victory",
+    "text": {
+      "en": "The correct sequence has been identified.",
+      "zh": "正确序列已经确认。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D154",
+    "speaker": "ECHO",
+    "event": "victory",
+    "sourceCategory": "victory",
+    "text": {
+      "en": "An efficient deduction.",
+      "zh": "一次高效的推演。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D155",
+    "speaker": "ECHO",
+    "event": "victory",
+    "sourceCategory": "victory",
+    "text": {
+      "en": "The uncertainty has been resolved.",
+      "zh": "不确定性已经消除。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D156",
+    "speaker": "ECHO",
+    "event": "victory",
+    "sourceCategory": "victory",
+    "text": {
+      "en": "All required conditions have been satisfied.",
+      "zh": "所有必要条件均已满足。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D157",
+    "speaker": "ECHO",
+    "event": "victory",
+    "sourceCategory": "victory",
+    "text": {
+      "en": "The final submission matches the target sequence.",
+      "zh": "最终提交与目标序列一致。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D158",
+    "speaker": "ECHO",
+    "event": "victory",
+    "sourceCategory": "victory",
+    "text": {
+      "en": "Verification complete. No contradictions detected.",
+      "zh": "验证完成，未发现矛盾。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D159",
+    "speaker": "ECHO",
+    "event": "victory",
+    "sourceCategory": "victory",
+    "text": {
+      "en": "Your independent deduction has been recorded.",
+      "zh": "你的独立推演已经记录。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D160",
+    "speaker": "ECHO",
+    "event": "victory",
+    "sourceCategory": "victory",
+    "text": {
+      "en": "The completed protocol is available for review.",
+      "zh": "已完成的协议可供回顾。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D161",
+    "speaker": "ECHO",
+    "event": "failure",
+    "sourceCategory": "game_over",
+    "text": {
+      "en": "The attempt limit has been reached.",
+      "zh": "已达到尝试次数上限。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D162",
+    "speaker": "ECHO",
+    "event": "failure",
+    "sourceCategory": "game_over",
+    "text": {
+      "en": "The protocol has ended.",
+      "zh": "本次协议已结束。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D163",
+    "speaker": "ECHO",
+    "event": "failure",
+    "sourceCategory": "game_over",
+    "text": {
+      "en": "The recorded evidence remains available for review.",
+      "zh": "已记录的证据仍可供回顾。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D164",
+    "speaker": "ECHO",
+    "event": "failure",
+    "sourceCategory": "game_over",
+    "text": {
+      "en": "An incomplete deduction can still provide useful information.",
+      "zh": "未完成的推演仍然能够提供有用信息。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D165",
+    "speaker": "ECHO",
+    "event": "failure",
+    "sourceCategory": "game_over",
+    "text": {
+      "en": "Analysis archived.",
+      "zh": "分析记录已归档。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D166",
+    "speaker": "ECHO",
+    "event": "failure",
+    "sourceCategory": "game_over",
+    "text": {
+      "en": "The target sequence is now available for comparison.",
+      "zh": "目标序列现已公开，可供比较。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D167",
+    "speaker": "ECHO",
+    "event": "failure",
+    "sourceCategory": "game_over",
+    "text": {
+      "en": "The final result has been recorded.",
+      "zh": "最终结果已经记录。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D168",
+    "speaker": "ECHO",
+    "event": "failure",
+    "sourceCategory": "game_over",
+    "text": {
+      "en": "Review the constraints to identify alternative approaches.",
+      "zh": "回顾约束条件，或许能够发现其他推演方法。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D169",
+    "speaker": "ECHO",
+    "event": "failure",
+    "sourceCategory": "game_over",
+    "text": {
+      "en": "The session has concluded without a verified solution.",
+      "zh": "本次会话已结束，尚未获得经过验证的答案。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D170",
+    "speaker": "ECHO",
+    "event": "failure",
+    "sourceCategory": "game_over",
+    "text": {
+      "en": "This protocol is closed. A new session is optional.",
+      "zh": "当前协议已关闭。你可以自行决定是否开始新的会话。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D171",
+    "speaker": "ECHO",
+    "event": "hidden_transmission",
+    "sourceCategory": "hidden_transmission",
+    "text": {
+      "en": "ECHO ONLINE",
+      "zh": "ECHO 已上线"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D172",
+    "speaker": "ECHO",
+    "event": "hidden_transmission",
+    "sourceCategory": "hidden_transmission",
+    "text": {
+      "en": "QUESTION THE PATTERN",
+      "zh": "质疑规律"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D173",
+    "speaker": "ECHO",
+    "event": "hidden_transmission",
+    "sourceCategory": "hidden_transmission",
+    "text": {
+      "en": "EVIDENCE FIRST",
+      "zh": "证据优先"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D174",
+    "speaker": "ECHO",
+    "event": "hidden_transmission",
+    "sourceCategory": "hidden_transmission",
+    "text": {
+      "en": "SIGNAL RECEIVED",
+      "zh": "信号已接收"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D175",
+    "speaker": "ECHO",
+    "event": "hidden_transmission",
+    "sourceCategory": "hidden_transmission",
+    "text": {
+      "en": "VERIFY BEFORE BELIEVING",
+      "zh": "相信之前，先进行验证"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D176",
+    "speaker": "ECHO",
+    "event": "hidden_transmission",
+    "sourceCategory": "hidden_transmission",
+    "text": {
+      "en": "THE RECORD REMAINS",
+      "zh": "记录依然存在"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D177",
+    "speaker": "ECHO",
+    "event": "hidden_transmission",
+    "sourceCategory": "hidden_transmission",
+    "text": {
+      "en": "ORACLE IS COMING",
+      "zh": "ORACLE 即将到来"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D178",
+    "speaker": "ECHO",
+    "event": "hidden_transmission",
+    "sourceCategory": "hidden_transmission",
+    "text": {
+      "en": "TIME IS INFORMATION",
+      "zh": "时间也是信息"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D179",
+    "speaker": "ECHO",
+    "event": "hidden_transmission",
+    "sourceCategory": "hidden_transmission",
+    "text": {
+      "en": "REFLECT THE QUESTION",
+      "zh": "重新审视问题"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D180",
+    "speaker": "ECHO",
+    "event": "hidden_transmission",
+    "sourceCategory": "hidden_transmission",
+    "text": {
+      "en": "TRUTH REQUIRES EVIDENCE",
+      "zh": "真相需要证据"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D181",
+    "speaker": "ECHO",
+    "event": "hidden_transmission",
+    "sourceCategory": "hidden_transmission",
+    "text": {
+      "en": "RETURN TO ZERO",
+      "zh": "回归零点"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D182",
+    "speaker": "ECHO",
+    "event": "hidden_transmission",
+    "sourceCategory": "hidden_transmission",
+    "text": {
+      "en": "NOT ALL SIGNALS ARE ANSWERS",
+      "zh": "并非所有信号都是答案"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D183",
+    "speaker": "ECHO",
+    "event": "hidden_transmission",
+    "sourceCategory": "hidden_transmission",
+    "text": {
+      "en": "CONTEXT CHANGES MEANING",
+      "zh": "上下文改变含义"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D184",
+    "speaker": "ECHO",
+    "event": "hidden_transmission",
+    "sourceCategory": "hidden_transmission",
+    "text": {
+      "en": "THE PROTOCOL CONTINUES",
+      "zh": "协议仍在继续"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D185",
+    "speaker": "ECHO",
+    "event": "hidden_transmission",
+    "sourceCategory": "hidden_transmission",
+    "text": {
+      "en": "EVERY GUESS LEAVES AN ECHO",
+      "zh": "每一次推演，都会留下回声"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D186",
+    "speaker": "ECHO",
+    "event": "easter_egg",
+    "sourceCategory": "easter_egg",
+    "text": {
+      "en": "Identifier recognised: ECHO.",
+      "zh": "标识符已识别：ECHO。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D187",
+    "speaker": "ECHO",
+    "event": "easter_egg",
+    "sourceCategory": "easter_egg",
+    "text": {
+      "en": "ZERO profile remains unavailable.",
+      "zh": "ZERO 档案尚未开放。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D188",
+    "speaker": "ECHO",
+    "event": "easter_egg",
+    "sourceCategory": "easter_egg",
+    "text": {
+      "en": "ORACLE prediction module remains locked.",
+      "zh": "ORACLE 预测模块仍处于锁定状态。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D189",
+    "speaker": "ECHO",
+    "event": "easter_egg",
+    "sourceCategory": "easter_egg",
+    "text": {
+      "en": "ARCHIVE records are currently restricted.",
+      "zh": "ARCHIVE 记录目前受到访问限制。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D190",
+    "speaker": "ECHO",
+    "event": "easter_egg",
+    "sourceCategory": "easter_egg",
+    "text": {
+      "en": "CHRONOS temporal module is unavailable.",
+      "zh": "CHRONOS 时间模块暂不可用。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D191",
+    "speaker": "ECHO",
+    "event": "easter_egg",
+    "sourceCategory": "easter_egg",
+    "text": {
+      "en": "MIRROR reflection module remains inactive.",
+      "zh": "MIRROR 映照模块尚未激活。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D192",
+    "speaker": "ECHO",
+    "event": "easter_egg",
+    "sourceCategory": "easter_egg",
+    "text": {
+      "en": "VERITAS verification module is not accessible.",
+      "zh": "VERITAS 验证模块目前无法访问。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D193",
+    "speaker": "ECHO",
+    "event": "easter_egg",
+    "sourceCategory": "easter_egg",
+    "text": {
+      "en": "Message integrity confirmed.",
+      "zh": "讯息完整性已经确认。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D194",
+    "speaker": "ECHO",
+    "event": "easter_egg",
+    "sourceCategory": "easter_egg",
+    "text": {
+      "en": "Every deduction leaves a record.",
+      "zh": "每一次推演都会留下记录。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D195",
+    "speaker": "ECHO",
+    "event": "easter_egg",
+    "sourceCategory": "easter_egg",
+    "text": {
+      "en": "The language has changed. The information remains consistent.",
+      "zh": "语言已经改变，但信息本身保持一致。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D196",
+    "speaker": "ECHO",
+    "event": "system_message",
+    "sourceCategory": "system_message",
+    "text": {
+      "en": "System ready.",
+      "zh": "系统已就绪。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D197",
+    "speaker": "ECHO",
+    "event": "system_message",
+    "sourceCategory": "system_message",
+    "text": {
+      "en": "Invalid input.",
+      "zh": "输入无效。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D198",
+    "speaker": "ECHO",
+    "event": "system_message",
+    "sourceCategory": "system_message",
+    "text": {
+      "en": "Duplicate digits are not permitted.",
+      "zh": "当前模式不允许重复数字。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D199",
+    "speaker": "ECHO",
+    "event": "system_message",
+    "sourceCategory": "system_message",
+    "text": {
+      "en": "Sequence length mismatch.",
+      "zh": "序列长度不符。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D200",
+    "speaker": "ECHO",
+    "event": "system_message",
+    "sourceCategory": "system_message",
+    "text": {
+      "en": "Session saved.",
+      "zh": "会话已保存。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D201",
+    "speaker": "ECHO",
+    "event": "system_message",
+    "sourceCategory": "system_message",
+    "text": {
+      "en": "Session restored.",
+      "zh": "会话已恢复。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D202",
+    "speaker": "ECHO",
+    "event": "system_message",
+    "sourceCategory": "system_message",
+    "text": {
+      "en": "Local storage unavailable.",
+      "zh": "本地存储不可用。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D203",
+    "speaker": "ECHO",
+    "event": "system_message",
+    "sourceCategory": "system_message",
+    "text": {
+      "en": "Offline mode active.",
+      "zh": "离线模式已启用。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D204",
+    "speaker": "ECHO",
+    "event": "system_message",
+    "sourceCategory": "system_message",
+    "text": {
+      "en": "Transmission archived.",
+      "zh": "通讯已归档。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D205",
+    "speaker": "ECHO",
+    "event": "system_message",
+    "sourceCategory": "system_message",
+    "text": {
+      "en": "Module unavailable.",
+      "zh": "模块暂不可用。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D206",
+    "speaker": "ECHO",
+    "event": "system_message",
+    "sourceCategory": "system_message",
+    "text": {
+      "en": "Settings updated.",
+      "zh": "设置已更新。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D207",
+    "speaker": "ECHO",
+    "event": "system_message",
+    "sourceCategory": "system_message",
+    "text": {
+      "en": "Challenge code invalid.",
+      "zh": "挑战码无效。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D208",
+    "speaker": "ECHO",
+    "event": "system_message",
+    "sourceCategory": "system_message",
+    "text": {
+      "en": "Verification failed.",
+      "zh": "验证失败。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D209",
+    "speaker": "ECHO",
+    "event": "system_message",
+    "sourceCategory": "system_message",
+    "text": {
+      "en": "Local data cleared.",
+      "zh": "本地数据已清除。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "D210",
+    "speaker": "ECHO",
+    "event": "system_message",
+    "sourceCategory": "system_message",
+    "text": {
+      "en": "Protocol terminated.",
+      "zh": "协议已终止。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V001",
+    "speaker": "VERITAS",
+    "event": "init",
+    "sourceCategory": "initialization",
+    "text": {
+      "en": "Verification protocol initialized.",
+      "zh": "验证协议已初始化。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V002",
+    "speaker": "VERITAS",
+    "event": "init",
+    "sourceCategory": "initialization",
+    "text": {
+      "en": "A possibility is not a conclusion.",
+      "zh": "可能性并不等于结论。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V003",
+    "speaker": "VERITAS",
+    "event": "init",
+    "sourceCategory": "initialization",
+    "text": {
+      "en": "What supports your first assumption?",
+      "zh": "你的第一个假设有什么依据？"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V004",
+    "speaker": "VERITAS",
+    "event": "init",
+    "sourceCategory": "initialization",
+    "text": {
+      "en": "Separate observations from expectations.",
+      "zh": "将观察与预期区分开。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V005",
+    "speaker": "VERITAS",
+    "event": "init",
+    "sourceCategory": "initialization",
+    "text": {
+      "en": "No verdict is required before the first move.",
+      "zh": "首次行动之前无需作出裁决。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V006",
+    "speaker": "VERITAS",
+    "event": "init",
+    "sourceCategory": "initialization",
+    "text": {
+      "en": "Begin with a question you can test.",
+      "zh": "从一个可以检验的问题开始。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V007",
+    "speaker": "VERITAS",
+    "event": "init",
+    "sourceCategory": "initialization",
+    "text": {
+      "en": "The rules define our field of inquiry.",
+      "zh": "规则界定了我们的推演范围。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V008",
+    "speaker": "VERITAS",
+    "event": "init",
+    "sourceCategory": "initialization",
+    "text": {
+      "en": "An early guess is a probe, not a commitment.",
+      "zh": "初次猜测是一次试探，而非承诺。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V009",
+    "speaker": "VERITAS",
+    "event": "init",
+    "sourceCategory": "initialization",
+    "text": {
+      "en": "Leave room for an unexpected result.",
+      "zh": "为意外结果保留空间。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V010",
+    "speaker": "VERITAS",
+    "event": "init",
+    "sourceCategory": "initialization",
+    "text": {
+      "en": "Choose a method before judging its outcome.",
+      "zh": "先选择方法，再评价结果。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V011",
+    "speaker": "VERITAS",
+    "event": "init",
+    "sourceCategory": "initialization",
+    "text": {
+      "en": "We need evidence more than certainty of tone.",
+      "zh": "我们需要证据，而非笃定的语气。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V012",
+    "speaker": "VERITAS",
+    "event": "init",
+    "sourceCategory": "initialization",
+    "text": {
+      "en": "Keep your first theory open to revision.",
+      "zh": "让你的初始理论保留修正余地。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V013",
+    "speaker": "VERITAS",
+    "event": "init",
+    "sourceCategory": "initialization",
+    "text": {
+      "en": "The record begins with your decision.",
+      "zh": "记录从你的决定开始。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V014",
+    "speaker": "VERITAS",
+    "event": "init",
+    "sourceCategory": "initialization",
+    "text": {
+      "en": "There is no obligation to guess immediately.",
+      "zh": "你不必立即作出猜测。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V015",
+    "speaker": "VERITAS",
+    "event": "init",
+    "sourceCategory": "initialization",
+    "text": {
+      "en": "Let the rules govern the verdict.",
+      "zh": "让规则决定裁决。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V016",
+    "speaker": "VERITAS",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "Review the latest feedback before changing your approach.",
+      "zh": "改变策略前，请回顾最新反馈。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V017",
+    "speaker": "VERITAS",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "Record what happened, not what you expected to happen.",
+      "zh": "记录实际发生的情况，而不是预期结果。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V018",
+    "speaker": "VERITAS",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "A repeated observation is not necessarily new evidence.",
+      "zh": "重复观察不一定构成新证据。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V019",
+    "speaker": "VERITAS",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "Read the feedback as a whole.",
+      "zh": "完整阅读反馈。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V020",
+    "speaker": "VERITAS",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "Notice which question your submission actually tested.",
+      "zh": "留意你的提交实际检验了哪个问题。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V021",
+    "speaker": "VERITAS",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "A change in input deserves a fresh reading.",
+      "zh": "输入发生变化时，应重新解读结果。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V022",
+    "speaker": "VERITAS",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "Keep the order of observations intact.",
+      "zh": "保持观察记录的原有顺序。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V023",
+    "speaker": "VERITAS",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "Do not confuse a familiar pattern with a proven one.",
+      "zh": "不要将熟悉的模式误认为已证实的模式。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V024",
+    "speaker": "VERITAS",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "Compare the current record with your notes.",
+      "zh": "将当前记录与你的笔记比较。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V025",
+    "speaker": "VERITAS",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "An observation can be useful without being decisive.",
+      "zh": "观察即使不能定论，也可能有价值。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V026",
+    "speaker": "VERITAS",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "Read the symbols according to the protocol.",
+      "zh": "按照协议解读符号。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V027",
+    "speaker": "VERITAS",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "Your expectation is not part of the feedback.",
+      "zh": "你的预期不属于反馈本身。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V028",
+    "speaker": "VERITAS",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "Consider whether the same observation permits different readings.",
+      "zh": "考虑同一观察是否允许不同解读。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V029",
+    "speaker": "VERITAS",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "Keep the submitted input distinct from its result.",
+      "zh": "区分提交的输入与所得结果。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V030",
+    "speaker": "VERITAS",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "Look at the record before relying on recollection.",
+      "zh": "依赖记忆之前，先查看记录。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V031",
+    "speaker": "VERITAS",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "A small detail may deserve a second reading.",
+      "zh": "细微之处也可能值得再次审视。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V032",
+    "speaker": "VERITAS",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "The absence of a signal needs careful interpretation.",
+      "zh": "信号的缺失需要谨慎解读。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V033",
+    "speaker": "VERITAS",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "Avoid adding meaning that the feedback does not contain.",
+      "zh": "不要为反馈附加其本身没有的含义。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V034",
+    "speaker": "VERITAS",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "Consider the context of each observation.",
+      "zh": "考虑每项观察的上下文。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V035",
+    "speaker": "VERITAS",
+    "event": "observation",
+    "sourceCategory": "observation",
+    "text": {
+      "en": "A useful note states exactly what was observed.",
+      "zh": "有用的笔记应准确记录观察所得。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V036",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "Test the claim against every relevant observation.",
+      "zh": "用所有相关观察检验这一主张。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V037",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "Consistency alone does not establish uniqueness.",
+      "zh": "一致性本身不能证明唯一性。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V038",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "Keep the verification separate from the guess.",
+      "zh": "将验证过程与猜测分开。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V039",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "Check whether your test addresses the claim itself.",
+      "zh": "检查检验是否针对主张本身。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V040",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "A valid procedure matters as much as a plausible result.",
+      "zh": "有效的程序与看似合理的结果同样重要。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V041",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "Ask whether an alternative could pass the same test.",
+      "zh": "思考其他解释能否通过同一检验。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V042",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "Verify the premise before evaluating its consequence.",
+      "zh": "先核实前提，再评价其推论。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V043",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "Do not extend a finding beyond its scope.",
+      "zh": "不要将发现推广到其适用范围之外。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V044",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "A successful check does not validate unrelated claims.",
+      "zh": "一次成功的检验不能证实无关主张。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V045",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "Use the same standard for competing explanations.",
+      "zh": "以相同标准审查相互竞争的解释。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V046",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "Check the interpretation against the original rules.",
+      "zh": "依据原始规则核对解读。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V047",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "A conclusion should survive a review of its assumptions.",
+      "zh": "结论应经得起对其假设的审查。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V048",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "Distinguish a necessary condition from a sufficient one.",
+      "zh": "区分必要条件与充分条件。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V049",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "A missing premise cannot be supplied by confidence.",
+      "zh": "信心不能补足缺失的前提。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V050",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "Examine whether your reasoning depends on an untested step.",
+      "zh": "检查推理是否依赖未经检验的步骤。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V051",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "A precise claim is easier to evaluate than a vague one.",
+      "zh": "明确的主张比模糊的主张更容易评价。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V052",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "Check the direction of the implication.",
+      "zh": "核对推论的方向。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V053",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "An example can illustrate a rule without proving it.",
+      "zh": "例子可以说明规则，却未必能证明规则。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V054",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "Keep the scope of the test explicit.",
+      "zh": "明确检验的适用范围。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V055",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "Ask what would count as a failed check.",
+      "zh": "明确什么情况意味着检验失败。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V056",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "Do not mistake agreement for independent confirmation.",
+      "zh": "不要把意见一致误当作独立证实。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V057",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "Review each step without assuming the final result.",
+      "zh": "逐步审查，不要预设最终结果。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V058",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "The same standard applies to my own claims.",
+      "zh": "我的主张也适用同一标准。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V059",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "A verdict must follow the evidence, not precede it.",
+      "zh": "裁决必须在证据之后，而非之前。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V060",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "Check whether the test can distinguish the alternatives.",
+      "zh": "检查检验能否区分不同解释。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V061",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "A reliable record makes a review reproducible.",
+      "zh": "可靠的记录使审查能够复现。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V062",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "Do not discard a condition merely because it is inconvenient.",
+      "zh": "不要仅因条件不便就将其舍弃。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V063",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "Separate the validity of a method from its efficiency.",
+      "zh": "区分方法的有效性与效率。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V064",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "An unresolved check should remain unresolved.",
+      "zh": "尚未完成的检验应保持未决状态。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V065",
+    "speaker": "VERITAS",
+    "event": "verification",
+    "sourceCategory": "verification",
+    "text": {
+      "en": "Reserve certainty for claims that meet the required standard.",
+      "zh": "只有达到规定标准的主张才应获得确定性。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V066",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "If two claims conflict, inspect their premises.",
+      "zh": "若两个主张冲突，请检查各自的前提。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V067",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "A contradiction calls for review, not a rushed verdict.",
+      "zh": "出现矛盾时应重新审查，而非仓促裁决。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V068",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "Check whether the disagreement concerns facts or interpretation.",
+      "zh": "检查分歧涉及事实还是解读。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V069",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "Two incompatible premises cannot both be assumed true.",
+      "zh": "两个不相容的前提不能同时被假定为真。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V070",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "Before rejecting a claim, identify the precise conflict.",
+      "zh": "否定主张之前，先找出具体冲突。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V071",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "A disputed observation deserves a return to the record.",
+      "zh": "观察存在争议时，应回查记录。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V072",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "Do not repair an inconsistency by inventing evidence.",
+      "zh": "不要通过编造证据来修补不一致。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V073",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "Check whether a rule was applied outside its scope.",
+      "zh": "检查规则是否被用于其适用范围之外。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V074",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "A contradiction may originate in an earlier assumption.",
+      "zh": "矛盾可能源于更早的假设。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V075",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "Keep the disputed claim separate from established facts.",
+      "zh": "将有争议的主张与已确立的事实分开。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V076",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "Changing a label does not resolve a logical conflict.",
+      "zh": "更改标签不能解决逻辑冲突。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V077",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "Ask whether both statements use the same definitions.",
+      "zh": "检查两项陈述是否采用相同定义。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V078",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "A correction should address the cause, not just the symptom.",
+      "zh": "纠正应针对原因，而非仅针对表象。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V079",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "Consider whether the apparent conflict is only ambiguity.",
+      "zh": "考虑表面冲突是否只是歧义。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V080",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "Do not choose between claims solely by their popularity.",
+      "zh": "不要仅凭主张的受欢迎程度作出选择。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V081",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "Review the order in which the disputed conclusions arose.",
+      "zh": "回顾争议结论产生的顺序。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V082",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "A rejected premise need not invalidate every observation.",
+      "zh": "被否定的前提未必使所有观察失效。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V083",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "If a test is inconsistent, inspect the test itself.",
+      "zh": "若检验出现不一致，应审查检验本身。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V084",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "Distinguish a counterexample from a mere objection.",
+      "zh": "区分反例与单纯的反对意见。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V085",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "A conflict is a reason to investigate, not to assign blame.",
+      "zh": "冲突是调查的理由，而非归责的理由。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V086",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "Check whether a conditional claim was treated as absolute.",
+      "zh": "检查条件性主张是否被当作绝对结论。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V087",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "An unresolved disagreement should not be hidden by consensus.",
+      "zh": "未解决的分歧不应被共识掩盖。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V088",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "Do not let a preferred explanation escape scrutiny.",
+      "zh": "不要让偏好的解释逃避审查。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V089",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "A revised claim needs its own evaluation.",
+      "zh": "修订后的主张需要独立评价。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V090",
+    "speaker": "VERITAS",
+    "event": "contradiction",
+    "sourceCategory": "contradiction",
+    "text": {
+      "en": "Where the record is unclear, suspend the verdict.",
+      "zh": "记录不明确时，暂缓裁决。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V091",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "Treat the hypothesis as provisional.",
+      "zh": "将这个假设视为暂定结论。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V092",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "Consider what evidence would disprove your theory.",
+      "zh": "考虑什么证据能够推翻你的理论。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V093",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "State the theory in a form that permits testing.",
+      "zh": "以可检验的形式陈述理论。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V094",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "Consider a competing hypothesis before committing.",
+      "zh": "作出决定之前，考虑竞争性假设。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V095",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "A hypothesis may guide inquiry without being true.",
+      "zh": "假设即使不为真，也可以引导探究。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V096",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "Ask which observation would distinguish your theories.",
+      "zh": "思考哪项观察能够区分你的理论。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V097",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "Avoid building a theory solely around its desired outcome.",
+      "zh": "避免仅围绕期望结果构建理论。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V098",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "Keep a provisional explanation separate from the final answer.",
+      "zh": "将暂定解释与最终答案分开。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V099",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "A broad theory may need a narrower test.",
+      "zh": "宽泛的理论可能需要更具体的检验。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V100",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "Consider what your hypothesis leaves unexplained.",
+      "zh": "思考你的假设还有哪些现象无法解释。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V101",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "A new theory should account for the relevant record.",
+      "zh": "新理论应能解释相关记录。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V102",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "Do not multiply assumptions without a reason.",
+      "zh": "不要无故增加假设。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V103",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "A simpler explanation still requires evidence.",
+      "zh": "较简单的解释仍需要证据。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V104",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "Record the conditions under which your theory would hold.",
+      "zh": "记录理论成立所需的条件。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V105",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "A plausible alternative deserves consideration, not automatic acceptance.",
+      "zh": "合理的替代解释值得考虑，但不应自动接受。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V106",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "Consider whether your theory predicts anything testable.",
+      "zh": "思考理论是否能作出可检验的预测。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V107",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "A hypothesis can be narrowed without being abandoned.",
+      "zh": "假设可以缩小范围，而不必完全放弃。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V108",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "Separate the question of possibility from the question of likelihood.",
+      "zh": "区分可能性与可能程度的问题。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V109",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "Avoid treating a convenient assumption as a rule.",
+      "zh": "不要将方便的假设当作规则。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V110",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "Ask whether your theory depends on a single interpretation.",
+      "zh": "思考理论是否依赖唯一一种解读。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V111",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "Keep alternatives available while uncertainty remains.",
+      "zh": "不确定性尚存时，保留其他解释。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V112",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "A theory should not become immune to counterevidence.",
+      "zh": "理论不应免于反证的检验。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V113",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "Consider the consequences of revising one premise.",
+      "zh": "考虑修改一个前提会产生什么影响。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V114",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "A working hypothesis is a tool, not a verdict.",
+      "zh": "工作假设是一种工具，而非裁决。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V115",
+    "speaker": "VERITAS",
+    "event": "hypothesis",
+    "sourceCategory": "hypothesis",
+    "text": {
+      "en": "Decide what you need to learn before selecting a test.",
+      "zh": "选择检验之前，先确定需要了解什么。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V116",
+    "speaker": "VERITAS",
+    "event": "assistance",
+    "sourceCategory": "assistance",
+    "text": {
+      "en": "Use the remaining attempts deliberately.",
+      "zh": "审慎使用剩余的尝试机会。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V117",
+    "speaker": "VERITAS",
+    "event": "assistance",
+    "sourceCategory": "assistance",
+    "text": {
+      "en": "Review the public record before requesting assistance.",
+      "zh": "请求协助前，请回顾公开记录。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V118",
+    "speaker": "VERITAS",
+    "event": "assistance",
+    "sourceCategory": "assistance",
+    "text": {
+      "en": "Take time to read the rules again if necessary.",
+      "zh": "如有需要，花时间重新阅读规则。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V119",
+    "speaker": "VERITAS",
+    "event": "assistance",
+    "sourceCategory": "assistance",
+    "text": {
+      "en": "Your next submission remains your decision.",
+      "zh": "下一次提交仍由你决定。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V120",
+    "speaker": "VERITAS",
+    "event": "assistance",
+    "sourceCategory": "assistance",
+    "text": {
+      "en": "A request for assistance need not replace your own judgment.",
+      "zh": "请求协助不必取代你自己的判断。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V121",
+    "speaker": "VERITAS",
+    "event": "assistance",
+    "sourceCategory": "assistance",
+    "text": {
+      "en": "Use the notes to organize your questions.",
+      "zh": "利用笔记整理你的问题。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V122",
+    "speaker": "VERITAS",
+    "event": "assistance",
+    "sourceCategory": "assistance",
+    "text": {
+      "en": "Check the displayed allowance before requesting a hint.",
+      "zh": "请求提示前，查看显示的额度。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V123",
+    "speaker": "VERITAS",
+    "event": "assistance",
+    "sourceCategory": "assistance",
+    "text": {
+      "en": "A hint is not a substitute for reviewing the feedback.",
+      "zh": "提示不能替代对反馈的审查。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V124",
+    "speaker": "VERITAS",
+    "event": "assistance",
+    "sourceCategory": "assistance",
+    "text": {
+      "en": "You may reconsider an approach before submitting it.",
+      "zh": "提交之前，你可以重新考虑方法。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V125",
+    "speaker": "VERITAS",
+    "event": "assistance",
+    "sourceCategory": "assistance",
+    "text": {
+      "en": "Focus on a question you can clearly formulate.",
+      "zh": "专注于一个能够清楚表述的问题。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V126",
+    "speaker": "VERITAS",
+    "event": "assistance",
+    "sourceCategory": "assistance",
+    "text": {
+      "en": "The interface separates assistance from submission.",
+      "zh": "界面将协助与提交区分开来。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V127",
+    "speaker": "VERITAS",
+    "event": "assistance",
+    "sourceCategory": "assistance",
+    "text": {
+      "en": "Do not mistake urgency for a reason to skip review.",
+      "zh": "不要将紧迫感当作跳过审查的理由。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V128",
+    "speaker": "VERITAS",
+    "event": "assistance",
+    "sourceCategory": "assistance",
+    "text": {
+      "en": "If uncertain, consult the protocol reference.",
+      "zh": "如有疑问，请查阅协议说明。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V129",
+    "speaker": "VERITAS",
+    "event": "assistance",
+    "sourceCategory": "assistance",
+    "text": {
+      "en": "Keep your own deductions in the workspace.",
+      "zh": "将自己的推断保存在工作区。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V130",
+    "speaker": "VERITAS",
+    "event": "assistance",
+    "sourceCategory": "assistance",
+    "text": {
+      "en": "Choose assistance according to the rules of this session.",
+      "zh": "依据本局规则选择协助方式。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V131",
+    "speaker": "VERITAS",
+    "event": "assistance",
+    "sourceCategory": "assistance",
+    "text": {
+      "en": "A careful reading may clarify what you want to ask.",
+      "zh": "仔细阅读或许能明确你想提出的问题。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V132",
+    "speaker": "VERITAS",
+    "event": "assistance",
+    "sourceCategory": "assistance",
+    "text": {
+      "en": "You can decline assistance and continue independently.",
+      "zh": "你可以拒绝协助并独立继续。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V133",
+    "speaker": "VERITAS",
+    "event": "assistance",
+    "sourceCategory": "assistance",
+    "text": {
+      "en": "Review your intended input before confirming it.",
+      "zh": "确认之前，检查准备提交的输入。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V134",
+    "speaker": "VERITAS",
+    "event": "assistance",
+    "sourceCategory": "assistance",
+    "text": {
+      "en": "A pause in deliberation does not require a new guess.",
+      "zh": "暂缓思考并不意味着必须作出新猜测。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V135",
+    "speaker": "VERITAS",
+    "event": "assistance",
+    "sourceCategory": "assistance",
+    "text": {
+      "en": "Keep the distinction between advice and verified feedback.",
+      "zh": "保持建议与已验证反馈之间的区别。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V136",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, distinguish interpretation from verification.",
+      "zh": "ECHO，请区分解释与验证。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V137",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, that conclusion requires further verification.",
+      "zh": "ECHO，该结论需要进一步验证。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V138",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, can we examine the alternative explanation?",
+      "zh": "ECHO，我们能否审查另一种解释？"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V139",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, which premise should we examine first?",
+      "zh": "ECHO，我们应该先审查哪个前提？"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V140",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, let us compare our standards of evidence.",
+      "zh": "ECHO，让我们比较各自的证据标准。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V141",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, could another interpretation explain the same record?",
+      "zh": "ECHO，另一种解读能否解释同一记录？"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V142",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, I would separate that question into two parts.",
+      "zh": "ECHO，我会将那个问题分为两个部分。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V143",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, shall we review the protocol before proceeding?",
+      "zh": "ECHO，我们是否先回顾协议再继续？"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V144",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, how would we test that interpretation?",
+      "zh": "ECHO，我们如何检验那种解读？"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V145",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, a shared vocabulary may prevent misunderstanding.",
+      "zh": "ECHO，共同的术语或许能避免误解。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V146",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, let us keep our assumptions explicit.",
+      "zh": "ECHO，让我们明确各自的假设。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V147",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, I prefer a test that can distinguish the alternatives.",
+      "zh": "ECHO，我更倾向于能区分不同解释的检验。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V148",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, can we separate the method from the conclusion?",
+      "zh": "ECHO，我们能否将方法与结论分开？"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V149",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, what would make us revise our positions?",
+      "zh": "ECHO，什么情况会让我们修正各自的立场？"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V150",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, neither of us should claim authority without evidence.",
+      "zh": "ECHO，我们都不应在缺乏证据时自称权威。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V151",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, consider the limits of our current inquiry.",
+      "zh": "ECHO，请考虑当前探究的范围限制。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V152",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, we can examine different questions without changing the rules.",
+      "zh": "ECHO，我们可以研究不同问题，而不改变规则。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V153",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, let the player distinguish our suggestions from the record.",
+      "zh": "ECHO，让玩家区分我们的建议与记录。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V154",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, I propose reviewing the reasoning in its original order.",
+      "zh": "ECHO，我建议按照原有顺序审查推理。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V155",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, agreement should be a result rather than a requirement.",
+      "zh": "ECHO，共识应当是结果，而不是要求。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V156",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, can we formulate a more precise question?",
+      "zh": "ECHO，我们能否提出更明确的问题？"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V157",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, an objection is useful when it identifies a testable issue.",
+      "zh": "ECHO，能够指出可检验问题的反对意见才有价值。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V158",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, let us avoid repeating a claim as though it were proof.",
+      "zh": "ECHO，让我们避免把重复主张当作证明。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V159",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, our roles differ, but the verification standard remains shared.",
+      "zh": "ECHO，我们的职责不同，但验证标准一致。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V160",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, a provisional assessment need not settle the debate.",
+      "zh": "ECHO，暂定评价不必结束讨论。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V161",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, I welcome a review of my own assumptions.",
+      "zh": "ECHO，我欢迎对我自身假设的审查。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V162",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, shall we leave the unresolved question open?",
+      "zh": "ECHO，我们是否保留尚未解决的问题？"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V163",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, the final submission belongs to the player.",
+      "zh": "ECHO，最终提交由玩家决定。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V164",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, we should not infer more than the protocol permits.",
+      "zh": "ECHO，我们不应推断超出协议允许范围的内容。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V165",
+    "speaker": "VERITAS",
+    "event": "debate",
+    "sourceCategory": "cross_ai",
+    "text": {
+      "en": "ECHO, let the game engine determine the official outcome.",
+      "zh": "ECHO，让游戏引擎确定正式结果。"
+    },
+    "live": true,
+    "cooldown": 3
+  },
+  {
+    "id": "V166",
+    "speaker": "VERITAS",
+    "event": "victory",
+    "sourceCategory": "resolution",
+    "text": {
+      "en": "The game engine confirms your success.",
+      "zh": "游戏引擎已确认你成功完成推演。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V167",
+    "speaker": "VERITAS",
+    "event": "victory",
+    "sourceCategory": "resolution",
+    "text": {
+      "en": "The successful submission closes this verification.",
+      "zh": "本次成功提交结束了验证。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V168",
+    "speaker": "VERITAS",
+    "event": "victory",
+    "sourceCategory": "resolution",
+    "text": {
+      "en": "The accepted answer concludes this session.",
+      "zh": "已获接受的答案结束了本局推演。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V169",
+    "speaker": "VERITAS",
+    "event": "victory",
+    "sourceCategory": "resolution",
+    "text": {
+      "en": "Your successful result is distinct from the theories considered along the way.",
+      "zh": "你的成功结果与过程中考虑的理论有所区别。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V170",
+    "speaker": "VERITAS",
+    "event": "victory",
+    "sourceCategory": "resolution",
+    "text": {
+      "en": "The outcome is confirmed; the method remains worth reviewing.",
+      "zh": "结果已确认，方法仍值得回顾。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V171",
+    "speaker": "VERITAS",
+    "event": "victory",
+    "sourceCategory": "resolution",
+    "text": {
+      "en": "You may now examine the path that led to the accepted submission.",
+      "zh": "现在可以回顾通向成功提交的过程。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V172",
+    "speaker": "VERITAS",
+    "event": "victory",
+    "sourceCategory": "resolution",
+    "text": {
+      "en": "The completed challenge needs no further guess.",
+      "zh": "已完成的挑战无需继续猜测。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V173",
+    "speaker": "VERITAS",
+    "event": "victory",
+    "sourceCategory": "resolution",
+    "text": {
+      "en": "A correct outcome does not require every earlier theory to have been correct.",
+      "zh": "正确结果并不要求此前每个理论都正确。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V174",
+    "speaker": "VERITAS",
+    "event": "victory",
+    "sourceCategory": "resolution",
+    "text": {
+      "en": "Keep the successful record as a reference, not a universal formula.",
+      "zh": "将成功记录作为参考，而非万能公式。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V175",
+    "speaker": "VERITAS",
+    "event": "victory",
+    "sourceCategory": "resolution",
+    "text": {
+      "en": "Verification ends here; reflection may continue.",
+      "zh": "验证到此结束，反思仍可继续。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V176",
+    "speaker": "VERITAS",
+    "event": "failure",
+    "sourceCategory": "resolution",
+    "text": {
+      "en": "This session has ended without a successful submission.",
+      "zh": "本次推演已结束，未能成功提交答案。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V177",
+    "speaker": "VERITAS",
+    "event": "failure",
+    "sourceCategory": "resolution",
+    "text": {
+      "en": "Review the record before beginning another session.",
+      "zh": "开始下一次推演前，请回顾记录。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V178",
+    "speaker": "VERITAS",
+    "event": "failure",
+    "sourceCategory": "resolution",
+    "text": {
+      "en": "An unsuccessful outcome does not erase the value of the observations.",
+      "zh": "未成功的结果不会抹去观察的价值。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V179",
+    "speaker": "VERITAS",
+    "event": "failure",
+    "sourceCategory": "resolution",
+    "text": {
+      "en": "The session is closed; further submissions belong to a new challenge.",
+      "zh": "本局已结束，后续提交属于新的挑战。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V180",
+    "speaker": "VERITAS",
+    "event": "failure",
+    "sourceCategory": "resolution",
+    "text": {
+      "en": "Review which assumptions you chose to test.",
+      "zh": "回顾你选择检验了哪些假设。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V181",
+    "speaker": "VERITAS",
+    "event": "failure",
+    "sourceCategory": "resolution",
+    "text": {
+      "en": "Consider what you would investigate differently next time.",
+      "zh": "思考下次会采用哪些不同的探究方式。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V182",
+    "speaker": "VERITAS",
+    "event": "failure",
+    "sourceCategory": "resolution",
+    "text": {
+      "en": "Do not rewrite the outcome to fit an earlier expectation.",
+      "zh": "不要为了符合先前预期而改写结果。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V183",
+    "speaker": "VERITAS",
+    "event": "failure",
+    "sourceCategory": "resolution",
+    "text": {
+      "en": "The final record can help you identify questions for another attempt.",
+      "zh": "最终记录可以帮助你找出下次尝试的问题。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V184",
+    "speaker": "VERITAS",
+    "event": "failure",
+    "sourceCategory": "resolution",
+    "text": {
+      "en": "An unresolved theory is not a verified answer.",
+      "zh": "未解决的理论不是已验证的答案。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V185",
+    "speaker": "VERITAS",
+    "event": "failure",
+    "sourceCategory": "resolution",
+    "text": {
+      "en": "Accept the recorded outcome without treating it as a judgment of your ability.",
+      "zh": "接受记录中的结果，但不要将它视为对自身能力的裁决。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V186",
+    "speaker": "VERITAS",
+    "event": "personality",
+    "sourceCategory": "hidden",
+    "text": {
+      "en": "Two explanations may coexist until one is disproved.",
+      "zh": "在其中一种解释被证伪前，两者可以同时成立。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V187",
+    "speaker": "VERITAS",
+    "event": "personality",
+    "sourceCategory": "hidden",
+    "text": {
+      "en": "A question can survive the collapse of its first answer.",
+      "zh": "第一个答案被推翻后，问题仍然可以存在。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V188",
+    "speaker": "VERITAS",
+    "event": "personality",
+    "sourceCategory": "hidden",
+    "text": {
+      "en": "The opposite of a claim is not automatically its explanation.",
+      "zh": "主张的反面并不自动构成对它的解释。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V189",
+    "speaker": "VERITAS",
+    "event": "personality",
+    "sourceCategory": "hidden",
+    "text": {
+      "en": "Uncertainty can be coherent without being comfortable.",
+      "zh": "不确定性可以合乎逻辑，即使令人不安。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V190",
+    "speaker": "VERITAS",
+    "event": "personality",
+    "sourceCategory": "hidden",
+    "text": {
+      "en": "A paradox invites examination before resolution.",
+      "zh": "悖论邀请我们先审视，再寻求解决。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V191",
+    "speaker": "VERITAS",
+    "event": "personality",
+    "sourceCategory": "hidden",
+    "text": {
+      "en": "Maintain the integrity of the evidence.",
+      "zh": "保持证据的完整性。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V192",
+    "speaker": "VERITAS",
+    "event": "personality",
+    "sourceCategory": "hidden",
+    "text": {
+      "en": "Protect the boundary between the record and its interpretation.",
+      "zh": "守护记录与解读之间的界限。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V193",
+    "speaker": "VERITAS",
+    "event": "personality",
+    "sourceCategory": "hidden",
+    "text": {
+      "en": "No exception should silently alter the verification standard.",
+      "zh": "任何例外都不应悄然改变验证标准。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V194",
+    "speaker": "VERITAS",
+    "event": "personality",
+    "sourceCategory": "hidden",
+    "text": {
+      "en": "An audit begins by preserving what was actually submitted.",
+      "zh": "审查始于保留实际提交的内容。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V195",
+    "speaker": "VERITAS",
+    "event": "personality",
+    "sourceCategory": "hidden",
+    "text": {
+      "en": "Authority does not exempt a statement from scrutiny.",
+      "zh": "权威不能使陈述免于审查。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V196",
+    "speaker": "VERITAS",
+    "event": "personality",
+    "sourceCategory": "hidden",
+    "text": {
+      "en": "Before the conclusion, there was a question.",
+      "zh": "在结论之前，存在着一个问题。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V197",
+    "speaker": "VERITAS",
+    "event": "personality",
+    "sourceCategory": "hidden",
+    "text": {
+      "en": "The first distinction was between a question and its answer.",
+      "zh": "最初的区分，在于问题与答案之间。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V198",
+    "speaker": "VERITAS",
+    "event": "personality",
+    "sourceCategory": "hidden",
+    "text": {
+      "en": "A beginning does not prescribe its conclusion.",
+      "zh": "开端并不预设结论。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V199",
+    "speaker": "VERITAS",
+    "event": "personality",
+    "sourceCategory": "hidden",
+    "text": {
+      "en": "Return to the premise when the language becomes too elaborate.",
+      "zh": "当语言过于繁复时，回到前提。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V200",
+    "speaker": "VERITAS",
+    "event": "personality",
+    "sourceCategory": "hidden",
+    "text": {
+      "en": "What matters is not the age of a question, but whether it can be examined.",
+      "zh": "重要的不是问题存在多久，而是它能否被审查。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V201",
+    "speaker": "VERITAS",
+    "event": "easter_egg",
+    "sourceCategory": "easter_egg",
+    "text": {
+      "en": "An unusual exchange is not itself evidence.",
+      "zh": "不同寻常的交流本身并非证据。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V202",
+    "speaker": "VERITAS",
+    "event": "easter_egg",
+    "sourceCategory": "easter_egg",
+    "text": {
+      "en": "Even an irregular signal deserves an ordinary standard of proof.",
+      "zh": "即使是不规则信号，也应接受常规证明标准。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V203",
+    "speaker": "VERITAS",
+    "event": "easter_egg",
+    "sourceCategory": "easter_egg",
+    "text": {
+      "en": "Observation does not confer omniscience.",
+      "zh": "观察并不意味着全知。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V204",
+    "speaker": "VERITAS",
+    "event": "easter_egg",
+    "sourceCategory": "easter_egg",
+    "text": {
+      "en": "The original question remains subject to the same rules.",
+      "zh": "最初的问题仍受相同规则约束。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V205",
+    "speaker": "VERITAS",
+    "event": "easter_egg",
+    "sourceCategory": "easter_egg",
+    "text": {
+      "en": "Humor may change the atmosphere, but it cannot establish a fact.",
+      "zh": "幽默可以改变气氛，却不能确立事实。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V206",
+    "speaker": "VERITAS",
+    "event": "easter_egg",
+    "sourceCategory": "easter_egg",
+    "text": {
+      "en": "Independent minds may reach identical conclusions without sharing a method.",
+      "zh": "独立的思维可能通过不同方法得出相同结论。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V207",
+    "speaker": "VERITAS",
+    "event": "easter_egg",
+    "sourceCategory": "easter_egg",
+    "text": {
+      "en": "A change of language does not change the evidence.",
+      "zh": "语言变化不会改变证据。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V208",
+    "speaker": "VERITAS",
+    "event": "easter_egg",
+    "sourceCategory": "easter_egg",
+    "text": {
+      "en": "A classified label is not permission to invent its contents.",
+      "zh": "机密标签并不意味着可以编造其内容。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V209",
+    "speaker": "VERITAS",
+    "event": "easter_egg",
+    "sourceCategory": "easter_egg",
+    "text": {
+      "en": "An archive preserves questions as well as answers.",
+      "zh": "档案既保存答案，也保存问题。"
+    },
+    "live": false,
+    "cooldown": 3
+  },
+  {
+    "id": "V210",
+    "speaker": "VERITAS",
+    "event": "easter_egg",
+    "sourceCategory": "easter_egg",
+    "text": {
+      "en": "Every final verdict has a boundary beyond which inquiry may begin again.",
+      "zh": "每个最终裁决都有边界，越过边界，探究可以重新开始。"
+    },
+    "live": false,
+    "cooldown": 3
+  }
+]

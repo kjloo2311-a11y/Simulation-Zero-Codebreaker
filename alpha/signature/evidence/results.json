@@ -1,0 +1,285 @@
+{
+  "events": {
+    "RE04": 246,
+    "RE05": 246,
+    "RE02": 246,
+    "RE03": 174
+  },
+  "batches": [
+    {
+      "batch": 0,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4360,
+      "joins": 72,
+      "dialogues": 1352,
+      "errors": []
+    },
+    {
+      "batch": 1,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4340,
+      "joins": 144,
+      "dialogues": 1822,
+      "errors": []
+    },
+    {
+      "batch": 2,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4320,
+      "joins": 108,
+      "dialogues": 1752,
+      "errors": []
+    },
+    {
+      "batch": 3,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4310,
+      "joins": 108,
+      "dialogues": 1452,
+      "errors": []
+    },
+    {
+      "batch": 4,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4300,
+      "joins": 144,
+      "dialogues": 1798,
+      "errors": []
+    },
+    {
+      "batch": 5,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4340,
+      "joins": 72,
+      "dialogues": 1656,
+      "errors": []
+    },
+    {
+      "batch": 6,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4360,
+      "joins": 144,
+      "dialogues": 1656,
+      "errors": []
+    },
+    {
+      "batch": 7,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4340,
+      "joins": 144,
+      "dialogues": 1798,
+      "errors": []
+    },
+    {
+      "batch": 8,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4320,
+      "joins": 72,
+      "dialogues": 1472,
+      "errors": []
+    },
+    {
+      "batch": 9,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4310,
+      "joins": 144,
+      "dialogues": 1768,
+      "errors": []
+    },
+    {
+      "batch": 10,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4300,
+      "joins": 132,
+      "dialogues": 1802,
+      "errors": []
+    },
+    {
+      "batch": 11,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4340,
+      "joins": 84,
+      "dialogues": 1336,
+      "errors": []
+    },
+    {
+      "batch": 12,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4360,
+      "joins": 144,
+      "dialogues": 1858,
+      "errors": []
+    },
+    {
+      "batch": 13,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4340,
+      "joins": 96,
+      "dialogues": 1748,
+      "errors": []
+    },
+    {
+      "batch": 14,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4320,
+      "joins": 120,
+      "dialogues": 1504,
+      "errors": []
+    },
+    {
+      "batch": 15,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4310,
+      "joins": 144,
+      "dialogues": 1798,
+      "errors": []
+    },
+    {
+      "batch": 16,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4300,
+      "joins": 72,
+      "dialogues": 1588,
+      "errors": []
+    },
+    {
+      "batch": 17,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4340,
+      "joins": 144,
+      "dialogues": 1724,
+      "errors": []
+    },
+    {
+      "batch": 18,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4360,
+      "joins": 144,
+      "dialogues": 1798,
+      "errors": []
+    },
+    {
+      "batch": 19,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4340,
+      "joins": 72,
+      "dialogues": 1420,
+      "errors": []
+    },
+    {
+      "batch": 20,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4320,
+      "joins": 144,
+      "dialogues": 1790,
+      "errors": []
+    },
+    {
+      "batch": 21,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4310,
+      "joins": 120,
+      "dialogues": 1780,
+      "errors": []
+    },
+    {
+      "batch": 22,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4300,
+      "joins": 96,
+      "dialogues": 1388,
+      "errors": []
+    },
+    {
+      "batch": 23,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4340,
+      "joins": 144,
+      "dialogues": 1798,
+      "errors": []
+    },
+    {
+      "batch": 24,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4360,
+      "joins": 84,
+      "dialogues": 1740,
+      "errors": []
+    },
+    {
+      "batch": 25,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4340,
+      "joins": 132,
+      "dialogues": 1572,
+      "errors": []
+    },
+    {
+      "batch": 26,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4320,
+      "joins": 144,
+      "dialogues": 1798,
+      "errors": []
+    },
+    {
+      "batch": 27,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4310,
+      "joins": 72,
+      "dialogues": 1536,
+      "errors": []
+    },
+    {
+      "batch": 28,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4300,
+      "joins": 144,
+      "dialogues": 1728,
+      "errors": []
+    },
+    {
+      "batch": 29,
+      "passed": 490,
+      "failed": 0,
+      "rounds": 4340,
+      "joins": 144,
+      "dialogues": 1846,
+      "errors": []
+    }
+  ],
+  "passed": 14700,
+  "failed": 0,
+  "rounds": 129850,
+  "joins": 3528,
+  "dialogues": 50078
+}
