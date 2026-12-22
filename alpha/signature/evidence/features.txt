@@ -1,0 +1,57 @@
+PASS 1 L01 first launch language choice after opening
+PASS 2 L02 Chinese button sets language before guide
+PASS 3 A01 guide opens Play selector
+PASS 4 A02 number independent page + localized status
+PASS 5 A03 cipher separate, hint and draft preserved
+PASS 6 L03 settings language changes immediately
+PASS 7 L04 switch preserves number guess and history
+PASS 8 L05 switch preserves cipher draft, hint and translated result
+PASS 9 L06 all main screens and AI Lab mode choice localized
+PASS 10 L07 preference persists in session reload
+PASS 11 L08 storage unavailable does not break either language
+PASS 12 No inline event handlers, no remote resources; mobile CSS present
+<div class="note">
+PASS 13 repeat, loss, reset
+PASS 14 tone independence, subtitles, persistence
+PASS 15 level 0
+PASS 16 level 1
+PASS 17 level 2
+PASS 18 level 3
+PASS 19 level 4
+PASS 20 level 5
+PASS 21 HT 0
+PASS 22 HT 1
+PASS 23 HT 2
+PASS 24 HT 3
+PASS 25 HT 4
+PASS 26 HT 5
+PASS 27 HT limit and loss
+PASS 28 random weights and repeat exclusion
+PASS 29 round lock, manual, independence
+PASS 30 hidden discovery and archive persistence
+PASS 31 daily identity persists
+PASS 32 Silent
+PASS 33 Minimal
+PASS 34 Balanced
+PASS 35 Detailed
+PASS 36 On Demand
+PASS 37 defaults override legacy only
+PASS 38 F01 result report fields and fixed completion time
+PASS 39 F01 active time pauses outside game
+PASS 40 F01 cipher success/loss report parity
+PASS 41 F02 first, pure, silent; no duplicate award after restore
+PASS 42 F02 assistance disqualifies Pure Logic and Silent Victory
+PASS 43 F02 last chance and nightmare awards
+PASS 44 F02 cipher + daily operator awards
+PASS 45 F02 real visible unlocks all transmissions and all seven personas
+PASS 46 F04 spoiler-free share; copy fallback available
+PASS 47 F05 sound is opt-in and audio calls are guarded
+PASS 48 F06 restore active Number exact secret, guesses, hints, persona by difficulty
+PASS 49 F06 restore active Cipher draft, history, hint count, persona
+PASS 50 F06 import restores settings and progress across devices
+PASS 51 F06 invalid data never replaces live state, including XSS strings
+PASS 52 F06 export JSON fallback valid and does not leak via share
+PASS 53 F06 cancellation, confirmed clear, clean reload
+PASS 54 F06 backward migration: V2 daily progress
+PASS 55 F06 blocked storage still permits backups and play
+PASS 56 F07 reduced motion and F08 About, no F03 statistics

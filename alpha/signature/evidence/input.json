@@ -1,0 +1,732 @@
+{
+  "Simulation-Zero-Signature-V3.0(1).html": {
+    "bytes": 165847,
+    "sha256": "67d42284ceb58398a8a06ba3e98b51f2fe8974e9459ca7dc59941b5a64c3483b",
+    "buttons": 8,
+    "animations": 3,
+    "media": 11,
+    "localStorage": 4,
+    "functions": 94,
+    "script": 1,
+    "style": 1,
+    "styleBytes": 16152,
+    "scriptBytes": 149362,
+    "functionsNamed": [
+      "valid",
+      "score",
+      "enumerate",
+      "walk",
+      "create",
+      "snapshot",
+      "submit",
+      "deduction",
+      "hint",
+      "create",
+      "render",
+      "create",
+      "feedback",
+      "candidates",
+      "walk",
+      "evidence",
+      "sameDeduction",
+      "evaluate",
+      "proposal",
+      "number",
+      "readPref",
+      "writePref",
+      "go",
+      "setLanguage",
+      "begin",
+      "done",
+      "digit",
+      "voice",
+      "dailyCode",
+      "saveDaily",
+      "selectLevel",
+      "levelMenu",
+      "scorecard",
+      "fresh",
+      "submit",
+      "analysisLine",
+      "clue",
+      "ask",
+      "formatContext",
+      "pick",
+      "identify",
+      "nameOf",
+      "collection",
+      "personality",
+      "panel",
+      "formatContext",
+      "openSignal",
+      "keep",
+      "ended",
+      "signalHint",
+      "verifyCipher",
+      "signalMenu",
+      "signalPage",
+      "modeRows",
+      "modeControls",
+      "openModes",
+      "closeModes",
+      "chooseMode",
+      "languagePicks",
+      "protocolCard",
+      "render",
+      "metaFor",
+      "stopClock",
+      "startClock",
+      "markHelp",
+      "unlock",
+      "collectionAwards",
+      "finishRound",
+      "timeText",
+      "resultData",
+      "resultRows",
+      "finalLine",
+      "report",
+      "shareSummary",
+      "shareResult",
+      "achievementPanel",
+      "beep",
+      "packedMeta",
+      "packNumber",
+      "snapshotState",
+      "saveProgress",
+      "validMeta",
+      "safeList",
+      "parseBackup",
+      "applyParsed",
+      "install",
+      "syncPreferences",
+      "removePref",
+      "exportBackup",
+      "importBackup",
+      "clearAll",
+      "settingsExtra",
+      "migrateLegacy",
+      "initializeProgress"
+    ]
+  },
+  "Simulation-Zero-Signature-V3.0.html": {
+    "bytes": 165847,
+    "sha256": "67d42284ceb58398a8a06ba3e98b51f2fe8974e9459ca7dc59941b5a64c3483b",
+    "buttons": 8,
+    "animations": 3,
+    "media": 11,
+    "localStorage": 4,
+    "functions": 94,
+    "script": 1,
+    "style": 1,
+    "styleBytes": 16152,
+    "scriptBytes": 149362,
+    "functionsNamed": [
+      "valid",
+      "score",
+      "enumerate",
+      "walk",
+      "create",
+      "snapshot",
+      "submit",
+      "deduction",
+      "hint",
+      "create",
+      "render",
+      "create",
+      "feedback",
+      "candidates",
+      "walk",
+      "evidence",
+      "sameDeduction",
+      "evaluate",
+      "proposal",
+      "number",
+      "readPref",
+      "writePref",
+      "go",
+      "setLanguage",
+      "begin",
+      "done",
+      "digit",
+      "voice",
+      "dailyCode",
+      "saveDaily",
+      "selectLevel",
+      "levelMenu",
+      "scorecard",
+      "fresh",
+      "submit",
+      "analysisLine",
+      "clue",
+      "ask",
+      "formatContext",
+      "pick",
+      "identify",
+      "nameOf",
+      "collection",
+      "personality",
+      "panel",
+      "formatContext",
+      "openSignal",
+      "keep",
+      "ended",
+      "signalHint",
+      "verifyCipher",
+      "signalMenu",
+      "signalPage",
+      "modeRows",
+      "modeControls",
+      "openModes",
+      "closeModes",
+      "chooseMode",
+      "languagePicks",
+      "protocolCard",
+      "render",
+      "metaFor",
+      "stopClock",
+      "startClock",
+      "markHelp",
+      "unlock",
+      "collectionAwards",
+      "finishRound",
+      "timeText",
+      "resultData",
+      "resultRows",
+      "finalLine",
+      "report",
+      "shareSummary",
+      "shareResult",
+      "achievementPanel",
+      "beep",
+      "packedMeta",
+      "packNumber",
+      "snapshotState",
+      "saveProgress",
+      "validMeta",
+      "safeList",
+      "parseBackup",
+      "applyParsed",
+      "install",
+      "syncPreferences",
+      "removePref",
+      "exportBackup",
+      "importBackup",
+      "clearAll",
+      "settingsExtra",
+      "migrateLegacy",
+      "initializeProgress"
+    ]
+  },
+  "Simulation-Zero-V4.0-Alpha.html": {
+    "bytes": 161871,
+    "sha256": "845551ae581d04bdf818c6bb1aa8e16988f34a9a59db74a6b7a3aff56495abae",
+    "buttons": 4,
+    "animations": 0,
+    "media": 0,
+    "localStorage": 0,
+    "functions": 35,
+    "script": 1,
+    "style": 1,
+    "styleBytes": 790,
+    "scriptBytes": 160768,
+    "functionsNamed": [
+      "numberReasoning",
+      "cipherReasoning",
+      "create",
+      "submit",
+      "probability",
+      "ledger",
+      "create",
+      "roll",
+      "attach",
+      "submit",
+      "select",
+      "create",
+      "chemistry",
+      "feedback",
+      "evidence",
+      "predicate",
+      "verify",
+      "create",
+      "move",
+      "publicSummary",
+      "create",
+      "build",
+      "create",
+      "create",
+      "hint",
+      "create",
+      "create",
+      "create",
+      "validate",
+      "transform",
+      "load",
+      "start",
+      "submit",
+      "toggleLanguage",
+      "render"
+    ]
+  },
+  "Simulation-Zero-V4.0-Alpha.zip": {
+    "bytes": 135569,
+    "sha256": "5eca2ba949c1b56b98a99a636de54cc644df6f5a9e5424dd0f3df9d3ca6370f1"
+  },
+  "zip/Simulation-Zero-V4.0-Alpha.html": {
+    "bytes": 161871,
+    "sha256": "845551ae581d04bdf818c6bb1aa8e16988f34a9a59db74a6b7a3aff56495abae",
+    "buttons": 4,
+    "animations": 0,
+    "media": 0,
+    "localStorage": 0,
+    "functions": 35,
+    "script": 1,
+    "style": 1,
+    "styleBytes": 790,
+    "scriptBytes": 160768,
+    "functionsNamed": [
+      "numberReasoning",
+      "cipherReasoning",
+      "create",
+      "submit",
+      "probability",
+      "ledger",
+      "create",
+      "roll",
+      "attach",
+      "submit",
+      "select",
+      "create",
+      "chemistry",
+      "feedback",
+      "evidence",
+      "predicate",
+      "verify",
+      "create",
+      "move",
+      "publicSummary",
+      "create",
+      "build",
+      "create",
+      "create",
+      "hint",
+      "create",
+      "create",
+      "create",
+      "validate",
+      "transform",
+      "load",
+      "start",
+      "submit",
+      "toggleLanguage",
+      "render"
+    ]
+  },
+  "zip/README.md": {
+    "bytes": 237,
+    "sha256": "46b0c2eb14a754001b02da076351f31982c866b1cbea8469ab0a6385323880f7"
+  },
+  "zip/CHANGELOG.md": {
+    "bytes": 201,
+    "sha256": "8fd5f16a95ceb0052e802532b15fe2734ce50748585314f2282d06c5137274e5"
+  },
+  "zip/KNOWN-LIMITATIONS.md": {
+    "bytes": 410,
+    "sha256": "f3bacc38de2876f9d9a6620ba083278d59934eb16d694586116629d25b67f3f7"
+  },
+  "zip/QA-REPORT.md": {
+    "bytes": 350,
+    "sha256": "e0d5e77afef8821404653d720ed95f1e3966ef660d03be1dc5b29de832c3fe04"
+  },
+  "zip/alpha-smoke.py": {
+    "bytes": 1397,
+    "sha256": "a554739f18b685a7370a962ea24853aa11340001d3ffe66e81fca18827695dfd"
+  },
+  "zip/Hidden-Transmissions-V1.0.json": {
+    "bytes": 4232,
+    "sha256": "707fcb65f8e75817d8692c83ce0e72af14e70e4b405b9a92422e82d9276f7623",
+    "entries": 15
+  },
+  "zip/Cipher-Engine-V1.0.js": {
+    "bytes": 2556,
+    "sha256": "77667cf0bc85d8430f243f0db66d27fa2f32f8c726c6f8f26875fc04bbb147a2"
+  },
+  "zip/ECHO-Reasoning-Engine-V1.6.js": {
+    "bytes": 1196,
+    "sha256": "b4d4f0e81abda1d11bc70e2d002309ce4fe4eb2c5ee74b830ba5f64e8b0a4074"
+  },
+  "zip/dev04-encounter-integration/history.js": {
+    "bytes": 2422,
+    "sha256": "b816ea621b64f8ebd245b69331c83a9a3db57c7d91b9a062ba03dd53346a8e4f"
+  },
+  "zip/dev04-encounter-integration/results.txt": {
+    "bytes": 57,
+    "sha256": "e64e8d3505685069b21f9e6fb82b9402ade70d2a72265ee9d68545a1fa7e4767"
+  },
+  "zip/dev04-encounter-integration/test.js": {
+    "bytes": 2039,
+    "sha256": "e01b715a58dea9702b17cb0a6bfe74e86b920f439344650d5f4f9e5c54bbfc01"
+  },
+  "zip/dev04-encounter-integration/coordinator.js": {
+    "bytes": 6190,
+    "sha256": "9914d8a4e661e8c8a0de8d1a6e87002ac755f51ded5d78ed511d1e2bfe24607c"
+  },
+  "zip/dev04-ac06/results.json": {
+    "bytes": 2932,
+    "sha256": "7ed30571fc2a50926c1283599335ca187ecc7a0017ffc33a2f92d8c33adf137c",
+    "entries": 30
+  },
+  "zip/dev04-ac06/batch-12.json": {
+    "bytes": 62,
+    "sha256": "cde7d7842a78e21db0a478e63ab5f66f6372efda7ccbcf34ace1a6ed0bc79b55",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-06.json": {
+    "bytes": 61,
+    "sha256": "a83365a422251c1d9c64b64896b28291fcdcd508a72243ce6990863768cde2e3",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-10.json": {
+    "bytes": 62,
+    "sha256": "6b4720158171ed48d76528d03b189cf690e62883a000bbf6cae2e96635b06bc7",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-03.json": {
+    "bytes": 61,
+    "sha256": "f6e300be48ae7e1827268bcde5cfc48935ebfeb4390c02a193765a21ed3d4ae4",
+    "entries": 5
+  },
+  "zip/dev04-ac06/test.js": {
+    "bytes": 1590,
+    "sha256": "dc7cdb45dfabe2a174573121d55fe542878b3880f746664c77a2f500b7dd277b"
+  },
+  "zip/dev04-ac06/batch-09.json": {
+    "bytes": 61,
+    "sha256": "32ef44ec381fad7360b5f0f36a49862ea660954bb4d0765efd369d97175c93b8",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-07.json": {
+    "bytes": 61,
+    "sha256": "0d2fe702f120dd4ddd83bde623095f99c610281c4a25c10c5fe0440728c54101",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-22.json": {
+    "bytes": 62,
+    "sha256": "408f36c9e9c28e60999cf17ef52817221946e14be92754e8c1bf39ed616148bd",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-15.json": {
+    "bytes": 62,
+    "sha256": "d21912b690e485521a78fe21a553995aa2aa42d461ffd58dcb313189a7577472",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-19.json": {
+    "bytes": 62,
+    "sha256": "3ee40c3df0dcdecdbd50a826480ad3c850edaabda5fb84ad19f28810b0cfe6da",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-08.json": {
+    "bytes": 61,
+    "sha256": "c6341373fbeb816bd5881b724ce3f2af7794b72f8bc34cf51a33ccbbf5bbd48f",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-02.json": {
+    "bytes": 61,
+    "sha256": "9519519ee52329af265a2a09f8705cffc70c10035d38b95b5d9b2a967c096824",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-00.json": {
+    "bytes": 61,
+    "sha256": "11af1507c4fe8311213c0a1ddb2f5459f3cc5f0116c1483941909cb6b679cf87",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-23.json": {
+    "bytes": 62,
+    "sha256": "cec0179b44d51aa79a341869ad158d27544fb28c4b27417d9ecc993a64c7641a",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-24.json": {
+    "bytes": 62,
+    "sha256": "f047c8efafa764b64197ed0b8dd9831a8203a317502f19d345e516a59c5a5122",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-05.json": {
+    "bytes": 61,
+    "sha256": "030e0d3df9779aa36169dde24a68c59b951bac6f8b602e4c665780fdf17e5ce2",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-04.json": {
+    "bytes": 61,
+    "sha256": "058850059258182d084901a07a24febef631b0a25a0806d292863548ccf298ab",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-14.json": {
+    "bytes": 62,
+    "sha256": "3447df4951e99e291c7b10c8597a3bbd79cef2ce0bf6d30ad3c7b6e3c8a0cfef",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-29.json": {
+    "bytes": 62,
+    "sha256": "9e6d3d6a0dda4e31549ba12cd283e07e271b83f4571041a2d7a49adfa0e74c96",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-27.json": {
+    "bytes": 62,
+    "sha256": "57bffff71ec8a88ac384542908855a47866f05e24d740a46d723900a85dc1eea",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-26.json": {
+    "bytes": 62,
+    "sha256": "c7e7d9eb13a923c4e64ed4cae0937712550689a1dbc6e482d6579bb68f895dc6",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-20.json": {
+    "bytes": 62,
+    "sha256": "85ecad6a926ad0ad367c26d4ae234dcdac35d97a0046625dbf818176206a9482",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-25.json": {
+    "bytes": 62,
+    "sha256": "b2335ece5f85571400897e3bf9ffeff160cdd71fc15efc75bc881e2328e1f2dd",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-01.json": {
+    "bytes": 61,
+    "sha256": "6a7469b93b6ad1e0f85adcd1057aad76640023835bb79da7b9c937254fd3dffa",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-28.json": {
+    "bytes": 62,
+    "sha256": "c08db4896a6fb19bfaad8e4116957f9e1b8634b053bbacc82a7996b9958d766d",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-13.json": {
+    "bytes": 62,
+    "sha256": "7389a027709a40a76a971f753bd6903afaafc8d5ce59e455c5d8849b185c003b",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-18.json": {
+    "bytes": 62,
+    "sha256": "bf6e6b4d369a25a476f21d5ee2430445cd407ce0683684bf71adbfc09c92b316",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-16.json": {
+    "bytes": 62,
+    "sha256": "e837830d0b192d62c2a215d607b8aa76d0f5e83227ba2eb9c2eee5c4ddae16ca",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-17.json": {
+    "bytes": 62,
+    "sha256": "50ee3dc1c41275148c7764338921704b204438a206583e8dd6fc1b3579d19eaa",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-21.json": {
+    "bytes": 62,
+    "sha256": "4cfa6660607f25c4043fd745864a38e9a41c943796e3798d795dbcafc8cf1bfe",
+    "entries": 5
+  },
+  "zip/dev04-ac06/batch-11.json": {
+    "bytes": 62,
+    "sha256": "41cadc6a3fc7bd38962674675765ceb2270813f7f1f6288035c61eec2dadc99d",
+    "entries": 5
+  },
+  "zip/dev04-ac01/build.py": {
+    "bytes": 1213,
+    "sha256": "d56b3d83675ad5e8f97fd34f10e8b21e3aa136ed9e1ff435155845da428c81a0"
+  },
+  "zip/dev04-ac01/dialogue.js": {
+    "bytes": 765,
+    "sha256": "793ba483c7b50834b858f25862a3571f80e2e76ce464a7dd9f1079a3952963e2"
+  },
+  "zip/dev04-ac01/bindings.json": {
+    "bytes": 123422,
+    "sha256": "733f5ac58f3d8d32c9cc99c4c0486c2a964d7c66fb2f7b23b12402d9efe129e1",
+    "entries": 420
+  },
+  "zip/dev04-ac01/coordinator.js": {
+    "bytes": 3406,
+    "sha256": "c504374bf3e8f49ab6fe8a1ccc7eb6b7f27445fbb7bc5d582f21c4ebd0bd517b"
+  },
+  "zip/dev04-ac03/results.txt": {
+    "bytes": 20,
+    "sha256": "f92cf047196da02f87244ba0a49840bfb8dc907b644e14aa9339fd62c66f3095"
+  },
+  "zip/dev04-ac03/test.js": {
+    "bytes": 1177,
+    "sha256": "7c8d6b6f60715cd513a9a22495ce20abaf5790291660ae201ee99a2cad699322"
+  },
+  "zip/dev04-ac03/ledger.js": {
+    "bytes": 1616,
+    "sha256": "6d44a9a7b4d52595ff16ba82a325cc4dbac2dd62da86da79538ca76d4720a481"
+  },
+  "zip/dev04-alpha/regression.js": {
+    "bytes": 1435,
+    "sha256": "8169fe45ef6ea4c7675d532b221c5c993ca001a610aee1027d63167f853b0e65"
+  },
+  "zip/dev04-alpha/test.js": {
+    "bytes": 847,
+    "sha256": "d94a4da560124f4119112b114f73d340c1bdb850a0f59f3218145d5c2fcd8753"
+  },
+  "zip/dev04-alpha/batch-00.json": {
+    "bytes": 69,
+    "sha256": "00cdc427de06e923bdc6d9fbb3607adebe7b05cc221fa21e16577ef5db59c9dd",
+    "entries": 4
+  },
+  "zip/dev04-alpha/coordinator.js": {
+    "bytes": 3596,
+    "sha256": "00988670e5abdb86f8d0bdf65c8f3f82f487e69191345118cc94c70045c7b497"
+  },
+  "zip/dev04-alpha/budget.js": {
+    "bytes": 1942,
+    "sha256": "1884df1c2b3e17f4fc4269a6ba096b6a3de706102f8d1dbc3ae4e1a798fb4ead"
+  },
+  "zip/dev04-alpha/README.md": {
+    "bytes": 393,
+    "sha256": "ef998baa4b19f74e7b45a608f1b7ea1501a56acdc47d46870f78cdf695388ced"
+  },
+  "zip/dev04-alpha/batches/00.json": {
+    "bytes": 69,
+    "sha256": "00cdc427de06e923bdc6d9fbb3607adebe7b05cc221fa21e16577ef5db59c9dd",
+    "entries": 4
+  },
+  "zip/dev04/dual-coordinator.js": {
+    "bytes": 4625,
+    "sha256": "d45b7657e123414ea1e07545e302b0d804312e2781b5c1f166fc777b22681bd4"
+  },
+  "zip/dev04/test.js": {
+    "bytes": 1366,
+    "sha256": "98db1422b43d514ef74b7a702902548b976c6ff18aaea3e03e123c1e499446ab"
+  },
+  "zip/dev04-re/results.txt": {
+    "bytes": 1919,
+    "sha256": "6d3efcbe6147e1a13be0ded1b244b34d0319f3516f8193cc852c9fc6767476a7"
+  },
+  "zip/dev04-re/test.js": {
+    "bytes": 2141,
+    "sha256": "0a4c124ba531cba5375436c22a6d1ae293ee536f9b819dfecd4777a6fbb58100"
+  },
+  "zip/dev04-re/encounters.js": {
+    "bytes": 1337,
+    "sha256": "dff36562924dc1bd2cc2d25b80ff01cc4524276ce082dede95633da3c3a7c5c1"
+  },
+  "zip/dev02/veritas-personality.js": {
+    "bytes": 1321,
+    "sha256": "f45e33d39d1e1d69e87ec1b1e31ef48288ab9347358c0e35496eff70ff02698d"
+  },
+  "zip/dev03/test.js": {
+    "bytes": 1400,
+    "sha256": "0f08393c899c10c8a231ff9117f35469db60eea60eb5402aa5f9ae6e1bba5335"
+  },
+  "zip/dev03/veritas-reasoning.js": {
+    "bytes": 3407,
+    "sha256": "2518e9b35fe48f11fb744688c98fac8d66e7c37240d7aa82ba3637cb24b7f3e6"
+  },
+  "zip/baseline/Simulation-Zero-Signature-V3.0.html": {
+    "bytes": 165847,
+    "sha256": "67d42284ceb58398a8a06ba3e98b51f2fe8974e9459ca7dc59941b5a64c3483b",
+    "buttons": 8,
+    "animations": 3,
+    "media": 11,
+    "localStorage": 4,
+    "functions": 94,
+    "script": 1,
+    "style": 1,
+    "styleBytes": 16152,
+    "scriptBytes": 149362,
+    "functionsNamed": [
+      "valid",
+      "score",
+      "enumerate",
+      "walk",
+      "create",
+      "snapshot",
+      "submit",
+      "deduction",
+      "hint",
+      "create",
+      "render",
+      "create",
+      "feedback",
+      "candidates",
+      "walk",
+      "evidence",
+      "sameDeduction",
+      "evaluate",
+      "proposal",
+      "number",
+      "readPref",
+      "writePref",
+      "go",
+      "setLanguage",
+      "begin",
+      "done",
+      "digit",
+      "voice",
+      "dailyCode",
+      "saveDaily",
+      "selectLevel",
+      "levelMenu",
+      "scorecard",
+      "fresh",
+      "submit",
+      "analysisLine",
+      "clue",
+      "ask",
+      "formatContext",
+      "pick",
+      "identify",
+      "nameOf",
+      "collection",
+      "personality",
+      "panel",
+      "formatContext",
+      "openSignal",
+      "keep",
+      "ended",
+      "signalHint",
+      "verifyCipher",
+      "signalMenu",
+      "signalPage",
+      "modeRows",
+      "modeControls",
+      "openModes",
+      "closeModes",
+      "chooseMode",
+      "languagePicks",
+      "protocolCard",
+      "render",
+      "metaFor",
+      "stopClock",
+      "startClock",
+      "markHelp",
+      "unlock",
+      "collectionAwards",
+      "finishRound",
+      "timeText",
+      "resultData",
+      "resultRows",
+      "finalLine",
+      "report",
+      "shareSummary",
+      "shareResult",
+      "achievementPanel",
+      "beep",
+      "packedMeta",
+      "packNumber",
+      "snapshotState",
+      "saveProgress",
+      "validMeta",
+      "safeList",
+      "parseBackup",
+      "applyParsed",
+      "install",
+      "syncPreferences",
+      "removePref",
+      "exportBackup",
+      "importBackup",
+      "clearAll",
+      "settingsExtra",
+      "migrateLegacy",
+      "initializeProgress"
+    ]
+  }
+}

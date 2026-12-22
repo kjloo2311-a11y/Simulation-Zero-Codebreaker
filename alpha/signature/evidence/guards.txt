@@ -1,0 +1,6 @@
+RE01 Correction verified
+RE02 Hypothesis Testing verified
+RE03 Evidence Comparison verified
+RE04 Strategy Conflict verified
+RE05 Agreement verified
+Rejected invalid or unauthorized inputs 24 and unverified consensus. Delayed joins and shared limits checked for both protocols across six levels.
